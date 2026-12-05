@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-04T22:03:47+00:00",
+ "generated_at": "2026-12-05T08:06:43+00:00",
  "sources": {
   "unionpay": {
    "ok": true,
-   "date": "2026-12-04",
+   "date": "2026-12-05",
    "stale": false,
    "name": "银联",
    "group": "card",
@@ -33,7 +33,7 @@
   },
   "visa": {
    "ok": true,
-   "date": "2026-12-04",
+   "date": "2026-12-05",
    "stale": false,
    "name": "Visa",
    "group": "card",
@@ -53,7 +53,7 @@
   },
   "abc": {
    "ok": true,
-   "date": "2026-12-05 06:03:41",
+   "date": "2026-12-05 16:06:44",
    "stale": false,
    "name": "农业银行",
    "group": "cn",
@@ -63,7 +63,7 @@
   },
   "boc": {
    "ok": true,
-   "date": "2026-12-05 05:55:43",
+   "date": "2026-12-05 10:30:00",
    "stale": false,
    "name": "中国银行",
    "group": "cn",
@@ -73,7 +73,7 @@
   },
   "ccb": {
    "ok": true,
-   "date": "2026-12-05 05:58:08",
+   "date": "2026-12-05 15:33:34",
    "stale": false,
    "name": "建设银行",
    "group": "cn",
@@ -83,7 +83,7 @@
   },
   "bocom": {
    "ok": true,
-   "date": "2026-12-04 22:55",
+   "date": "2026-12-05 15:55",
    "stale": false,
    "name": "交通银行",
    "group": "cn",
@@ -93,7 +93,7 @@
   },
   "cib": {
    "ok": true,
-   "date": "2026-12-05 06:03:28",
+   "date": "2026-12-05 08:00:00",
    "stale": false,
    "name": "兴业银行",
    "group": "cn",
@@ -103,7 +103,7 @@
   },
   "citic": {
    "ok": true,
-   "date": "2026-12-05 05:46",
+   "date": "2026-12-05 15:28",
    "stale": false,
    "name": "中信银行",
    "group": "cn",
@@ -113,7 +113,7 @@
   },
   "cgb": {
    "ok": true,
-   "date": "2026-12-04 23:20",
+   "date": "2026-12-05 16:00",
    "stale": false,
    "name": "广发银行",
    "group": "cn",
@@ -123,7 +123,7 @@
   },
   "pab": {
    "ok": true,
-   "date": "2026-12-05 05:46",
+   "date": "2026-12-05 16:01",
    "stale": false,
    "name": "平安银行",
    "group": "cn",
@@ -143,17 +143,17 @@
   },
   "shengjing": {
    "ok": true,
-   "date": "2026-12-04 16:29:58",
+   "date": "2026-12-04 16:29",
    "stale": false,
    "name": "盛京银行",
    "group": "cn",
-   "origin": "官网",
+   "origin": "kylc",
    "error": null,
-   "note": null
+   "note": "官网失败：RuntimeError: exchangeRate.html: HTTPSConnectionPool(host='www.shengjingbank.com.cn', port=44；正文= | index.shtml: 页面里没有找到牌价表；正文=外汇牌价 95337 在线客服 精彩商购 人才招聘 繁 登录 手机银行 微信银行 刷新生活 信用卡公众号 首页 零售银行 公司银行 信用卡 投资者关系 关于我们 借记卡 个人贷款 智慧金融 财富金融 跨境金融 盛银理财 存款保险 特色产品 "
   },
   "cbhb": {
    "ok": true,
-   "date": "2026-12-05 00:01",
+   "date": "2026-12-05 08:41",
    "stale": false,
    "name": "渤海银行",
    "group": "cn",
@@ -163,7 +163,7 @@
   },
   "cmb": {
    "ok": true,
-   "date": "2026-12-05 06:01",
+   "date": "2026-12-05 16:01",
    "stale": false,
    "name": "招商银行",
    "group": "cn",
@@ -173,7 +173,7 @@
   },
   "hsbc": {
    "ok": true,
-   "date": "2026-12-05 05:44",
+   "date": "2026-12-05 05:56",
    "stale": false,
    "name": "汇丰",
    "group": "hk",
@@ -183,7 +183,7 @@
   },
   "hangseng": {
    "ok": true,
-   "date": "2026-12-04 23:56",
+   "date": "2026-12-05 15:56",
    "stale": false,
    "name": "恒生",
    "group": "hk",
@@ -193,7 +193,7 @@
   },
   "bochk": {
    "ok": true,
-   "date": "2026-12-05 06:02:56",
+   "date": "2026-12-05 16:02:59",
    "stale": false,
    "name": "中银香港",
    "group": "hk",
@@ -203,7 +203,7 @@
   },
   "icbcasia": {
    "ok": true,
-   "date": "2026-12-05 05:50",
+   "date": "2026-12-05 15:50",
    "stale": false,
    "name": "工银亚洲",
    "group": "hk",
@@ -213,7 +213,7 @@
   },
   "cncbi": {
    "ok": true,
-   "date": "2026-12-05 06:00",
+   "date": "2026-12-05 16:01",
    "stale": false,
    "name": "信银国际",
    "group": "hk",
@@ -232,7 +232,7 @@
   },
   "cmbwlb": {
    "ok": true,
-   "date": "2026-12-05 06:04:38",
+   "date": "2026-12-05 16:07:39",
    "stale": false,
    "name": "招商永隆",
    "group": "hk",
@@ -246,139 +246,139 @@
    "unionpay": 6.6822,
    "jcb": 6.6437,
    "mastercard": 6.66728895,
-   "visa": 6.65876493
+   "visa": 6.66466727
   },
   "EUR": {
    "unionpay": 7.23940023,
    "jcb": 7.18378631,
    "mastercard": 7.24200925,
-   "visa": 7.22275566
+   "visa": 7.23915492
   },
   "GBP": {
    "unionpay": 8.67299981,
    "jcb": 8.6137763,
    "mastercard": 8.68013681,
-   "visa": 8.67236879
+   "visa": 8.67672365
   },
   "JPY": {
    "unionpay": 0.041554,
    "jcb": 0.04128368,
    "mastercard": 0.04157721,
-   "visa": 0.04157733
+   "visa": 0.04156087
   },
   "HKD": {
    "unionpay": 0.8523,
    "jcb": 0.8477205,
    "mastercard": 0.85128612,
-   "visa": 0.85024438
+   "visa": 0.85095138
   },
   "MOP": {
    "unionpay": 0.8279,
    "jcb": 0.82295305,
    "mastercard": 0.82649047,
-   "visa": 0.82609304
+   "visa": 0.82675197
   },
   "SGD": {
    "unionpay": 5.1678999,
    "jcb": 5.13163342,
    "mastercard": 5.15644794,
-   "visa": 5.15184648
+   "visa": 5.15680629
   },
   "AUD": {
    "unionpay": 4.43600007,
    "jcb": 4.3986011,
    "mastercard": 4.42174603,
-   "visa": 4.42807202
+   "visa": 4.4193342
   },
   "NZD": {
    "unionpay": 3.61193666,
    "jcb": 3.58025671,
    "mastercard": 3.60366968,
-   "visa": 3.62302734
+   "visa": 3.60224599
   },
   "CAD": {
    "unionpay": 4.69069994,
    "jcb": 4.65509474,
    "mastercard": 4.70421906,
-   "visa": 4.67970675
+   "visa": 4.70236262
   },
   "CHF": {
    "unionpay": 7.85570021,
    "jcb": 7.78931325,
    "mastercard": 7.8549598,
-   "visa": 7.86157759
+   "visa": 7.85556333
   },
   "KRW": {
    "unionpay": 0.00508513,
    "jcb": 0.00505717,
    "mastercard": 0.00507381,
-   "visa": 0.005054
+   "visa": 0.00507181
   },
   "THB": {
    "unionpay": 0.19774339,
    "jcb": 0.19672016,
    "mastercard": 0.19731842,
-   "visa": 0.19708612
+   "visa": 0.19736746
   },
   "MYR": {
    "unionpay": 1.60837718,
    "jcb": 1.58763007,
    "mastercard": 1.60002267,
-   "visa": 1.60066055
+   "visa": 1.59996668
   },
   "IDR": {
    "unionpay": 0.00036479,
    "jcb": 0.00036142,
    "mastercard": 0.00036003,
-   "visa": 0.00035957
+   "visa": 0.00035989
   },
   "LAK": {
    "unionpay": 0.00029625,
    "jcb": 0.00029366,
    "mastercard": 0.00029336,
-   "visa": 0.00029964
+   "visa": 0.00029325
   },
   "VND": {
    "unionpay": 0.0002549,
    "jcb": 0.00025267,
    "mastercard": 0.00025336,
-   "visa": 0.00025303
+   "visa": 0.00025326
   },
   "PHP": {
    "unionpay": 0.10466059,
    "jcb": 0.10376893,
    "mastercard": 0.10449642,
-   "visa": 0.10390337
+   "visa": 0.10418874
   },
   "DKK": {
    "unionpay": 0.96971858,
    "jcb": 0.96128052,
    "mastercard": 0.96891043,
-   "visa": 0.96646646
+   "visa": 0.96852944
   },
   "NOK": {
    "unionpay": 0.67929245,
    "jcb": 0.67289852,
    "mastercard": 0.67770325,
-   "visa": 0.68332912
+   "visa": 0.67800993
   },
   "SEK": {
    "unionpay": 0.64687214,
    "jcb": 0.64100195,
    "mastercard": 0.64559359,
-   "visa": 0.64689235
+   "visa": 0.64533973
   },
   "RUB": {
    "unionpay": 0.08130473,
    "jcb": 0.08043211,
    "mastercard": 0.08072753,
-   "visa": 0.08063098
+   "visa": 0.08069579
   },
   "ZAR": {
    "unionpay": 0.38541599,
    "jcb": 0.38210732,
    "mastercard": 0.38444922,
-   "visa": 0.38548256
+   "visa": 0.38429804
   }
  },
  "cards": {
@@ -387,139 +387,139 @@
     "unionpay": 4.43600007,
     "jcb": 4.3986011,
     "mastercard": 4.42174603,
-    "visa": 4.42807202
+    "visa": 4.4193342
    },
    "CAD": {
     "unionpay": 4.69069994,
     "jcb": 4.65509474,
     "mastercard": 4.70421906,
-    "visa": 4.67970675
+    "visa": 4.70236262
    },
    "CHF": {
     "unionpay": 7.85570021,
     "jcb": 7.78931325,
     "mastercard": 7.8549598,
-    "visa": 7.86157759
+    "visa": 7.85556333
    },
    "DKK": {
     "unionpay": 0.96971858,
     "jcb": 0.96128052,
     "mastercard": 0.96891043,
-    "visa": 0.96646646
+    "visa": 0.96852944
    },
    "EUR": {
     "unionpay": 7.23940023,
     "jcb": 7.18378631,
     "mastercard": 7.24200925,
-    "visa": 7.22275566
+    "visa": 7.23915492
    },
    "GBP": {
     "unionpay": 8.67299981,
     "jcb": 8.6137763,
     "mastercard": 8.68013681,
-    "visa": 8.67236879
+    "visa": 8.67672365
    },
    "HKD": {
     "unionpay": 0.8523,
     "jcb": 0.8477205,
     "mastercard": 0.85128612,
-    "visa": 0.85024438
+    "visa": 0.85095138
    },
    "IDR": {
     "unionpay": 0.00036479,
     "jcb": 0.00036142,
     "mastercard": 0.00036003,
-    "visa": 0.00035957
+    "visa": 0.00035989
    },
    "JPY": {
     "unionpay": 0.041554,
     "jcb": 0.04128368,
     "mastercard": 0.04157721,
-    "visa": 0.04157733
+    "visa": 0.04156087
    },
    "KRW": {
     "unionpay": 0.00508513,
     "jcb": 0.00505717,
     "mastercard": 0.00507381,
-    "visa": 0.005054
+    "visa": 0.00507181
    },
    "LAK": {
     "unionpay": 0.00029625,
     "jcb": 0.00029366,
     "mastercard": 0.00029336,
-    "visa": 0.00029964
+    "visa": 0.00029325
    },
    "MOP": {
     "unionpay": 0.8279,
     "jcb": 0.82295305,
     "mastercard": 0.82649047,
-    "visa": 0.82609304
+    "visa": 0.82675197
    },
    "MYR": {
     "unionpay": 1.60837718,
     "jcb": 1.58763007,
     "mastercard": 1.60002267,
-    "visa": 1.60066055
+    "visa": 1.59996668
    },
    "NOK": {
     "unionpay": 0.67929245,
     "jcb": 0.67289852,
     "mastercard": 0.67770325,
-    "visa": 0.68332912
+    "visa": 0.67800993
    },
    "NZD": {
     "unionpay": 3.61193666,
     "jcb": 3.58025671,
     "mastercard": 3.60366968,
-    "visa": 3.62302734
+    "visa": 3.60224599
    },
    "PHP": {
     "unionpay": 0.10466059,
     "jcb": 0.10376893,
     "mastercard": 0.10449642,
-    "visa": 0.10390337
+    "visa": 0.10418874
    },
    "RUB": {
     "unionpay": 0.08130473,
     "jcb": 0.08043211,
     "mastercard": 0.08072753,
-    "visa": 0.08063098
+    "visa": 0.08069579
    },
    "SEK": {
     "unionpay": 0.64687214,
     "jcb": 0.64100195,
     "mastercard": 0.64559359,
-    "visa": 0.64689235
+    "visa": 0.64533973
    },
    "SGD": {
     "unionpay": 5.1678999,
     "jcb": 5.13163342,
     "mastercard": 5.15644794,
-    "visa": 5.15184648
+    "visa": 5.15680629
    },
    "THB": {
     "unionpay": 0.19774339,
     "jcb": 0.19672016,
     "mastercard": 0.19731842,
-    "visa": 0.19708612
+    "visa": 0.19736746
    },
    "USD": {
     "unionpay": 6.6822,
     "jcb": 6.6437,
     "mastercard": 6.66728895,
-    "visa": 6.65876493
+    "visa": 6.66466727
    },
    "VND": {
     "unionpay": 0.0002549,
     "jcb": 0.00025267,
     "mastercard": 0.00025336,
-    "visa": 0.00025303
+    "visa": 0.00025326
    },
    "ZAR": {
     "unionpay": 0.38541599,
     "jcb": 0.38210732,
     "mastercard": 0.38444922,
-    "visa": 0.38548256
+    "visa": 0.38429804
    }
   },
   "HKD": {
@@ -527,139 +527,139 @@
     "unionpay": 5.22436845,
     "jcb": 5.18873981,
     "mastercard": 5.19419491,
-    "visa": 5.20799919
+    "visa": 5.19340387
    },
    "CAD": {
     "unionpay": 5.52430488,
     "jcb": 5.49130844,
     "mastercard": 5.52601405,
-    "visa": 5.50395495
+    "visa": 5.52600622
    },
    "CHF": {
     "unionpay": 9.24095567,
     "jcb": 9.18853944,
     "mastercard": 9.22716771,
-    "visa": 9.2462565
+    "visa": 9.23150665
    },
    "CNY": {
     "unionpay": 1.17799505,
     "jcb": 1.17963409,
     "mastercard": 1.17469318,
-    "visa": 1.17613245
+    "visa": 1.17515527
    },
    "DKK": {
     "unionpay": 1.14061278,
     "jcb": 1.13395927,
     "mastercard": 1.13817248,
-    "visa": 1.13669256
+    "visa": 1.13817248
    },
    "EUR": {
     "unionpay": 8.52359614,
     "jcb": 8.47423922,
     "mastercard": 8.50713889,
-    "visa": 8.4949173
+    "visa": 8.50713105
    },
    "GBP": {
     "unionpay": 10.2205108,
     "jcb": 10.16110416,
     "mastercard": 10.19649752,
-    "visa": 10.19985433
+    "visa": 10.19649752
    },
    "IDR": {
     "unionpay": 0.00042908,
     "jcb": 0.00042634,
     "mastercard": 0.00042293,
-    "visa": 0.00042291
+    "visa": 0.00042293
    },
    "JPY": {
     "unionpay": 0.04894127,
     "jcb": 0.04869964,
     "mastercard": 0.04884047,
-    "visa": 0.04890044
+    "visa": 0.04884047
    },
    "KRW": {
     "unionpay": 0.00598129,
     "jcb": 0.00596562,
     "mastercard": 0.00596017,
-    "visa": 0.00594418
+    "visa": 0.00596017
    },
    "LAK": {
     "unionpay": 0.00034846,
     "jcb": 0.00034642,
     "mastercard": 0.00034461,
-    "visa": 0.00035242
+    "visa": 0.00034461
    },
    "MOP": {
     "unionpay": 0.97087379,
     "jcb": 0.97078348,
     "mastercard": 0.97087272,
-    "visa": 0.97159482
+    "visa": 0.97156194
    },
    "MYR": {
     "unionpay": 1.89182264,
     "jcb": 1.87282256,
     "mastercard": 1.87953572,
-    "visa": 1.88258881
+    "visa": 1.88020927
    },
    "NOK": {
     "unionpay": 0.79900465,
     "jcb": 0.79377403,
     "mastercard": 0.79609339,
-    "visa": 0.80368555
+    "visa": 0.79676694
    },
    "NZD": {
     "unionpay": 4.24847085,
     "jcb": 4.22339287,
     "mastercard": 4.23320619,
-    "visa": 4.26116002
+    "visa": 4.23319836
    },
    "PHP": {
     "unionpay": 0.123105,
     "jcb": 0.12240936,
     "mastercard": 0.12275123,
-    "visa": 0.12220412
+    "visa": 0.12243795
    },
    "RUB": {
     "unionpay": 0.09563312,
     "jcb": 0.09488045,
     "mastercard": 0.09483008,
-    "visa": 0.09483272
+    "visa": 0.09483008
    },
    "SEK": {
     "unionpay": 0.76087088,
     "jcb": 0.75614776,
     "mastercard": 0.75837439,
-    "visa": 0.76083109
+    "visa": 0.75837439
    },
    "SGD": {
     "unionpay": 6.08878878,
     "jcb": 6.05344972,
     "mastercard": 6.05724423,
-    "visa": 6.05925381
+    "visa": 6.06004809
    },
    "THB": {
     "unionpay": 0.23259185,
     "jcb": 0.2320578,
     "mastercard": 0.2317886,
-    "visa": 0.23179939
+    "visa": 0.23193741
    },
    "USD": {
     "unionpay": 7.8598089,
     "jcb": 7.837135,
     "mastercard": 7.83201886,
-    "visa": 7.8315895
+    "visa": 7.83201886
    },
    "VND": {
     "unionpay": 0.00029982,
     "jcb": 0.00029806,
     "mastercard": 0.00029762,
-    "visa": 0.0002976
+    "visa": 0.00029762
    },
    "ZAR": {
     "unionpay": 0.45333812,
     "jcb": 0.45074682,
     "mastercard": 0.45160987,
-    "visa": 0.45337855
+    "visa": 0.45160987
    }
   },
   "USD": {
@@ -667,49 +667,49 @@
     "unionpay": 0.66469408,
     "jcb": 0.662071,
     "mastercard": 0.6632,
-    "visa": 0.664999
+    "visa": 0.663099
    },
    "CAD": {
     "unionpay": 0.70285486,
     "jcb": 0.70067805,
     "mastercard": 0.705567,
-    "visa": 0.702789
+    "visa": 0.705566
    },
    "CHF": {
     "unionpay": 1.17572269,
     "jcb": 1.17243603,
     "mastercard": 1.178134,
-    "visa": 1.180636
+    "visa": 1.178688
    },
    "CNY": {
     "unionpay": 0.15035962,
     "jcb": 0.15051854,
     "mastercard": 0.149986,
-    "visa": 0.150178
+    "visa": 0.150045
    },
    "DKK": {
     "unionpay": 0.14511966,
     "jcb": 0.14469054,
     "mastercard": 0.145323,
-    "visa": 0.145142
+    "visa": 0.145323
    },
    "EUR": {
     "unionpay": 1.08445336,
     "jcb": 1.081293,
     "mastercard": 1.0862,
-    "visa": 1.084699
+    "visa": 1.086199
    },
    "GBP": {
     "unionpay": 1.30035106,
     "jcb": 1.296533,
     "mastercard": 1.301899,
-    "visa": 1.302399
+    "visa": 1.301899
    },
    "HKD": {
     "unionpay": 0.12799523,
     "jcb": 0.12759765,
     "mastercard": 0.127681,
-    "visa": 0.127688
+    "visa": 0.127681
    },
    "IDR": {
     "unionpay": 5.459e-05,
@@ -721,73 +721,73 @@
     "unionpay": 0.00622678,
     "jcb": 0.00621396,
     "mastercard": 0.006236,
-    "visa": 0.006244
+    "visa": 0.006236
    },
    "KRW": {
     "unionpay": 0.000761,
     "jcb": 0.0007612,
     "mastercard": 0.000761,
-    "visa": 0.000759
+    "visa": 0.000761
    },
    "LAK": {
     "unionpay": 4.433e-05,
     "jcb": 4.42e-05,
     "mastercard": 4.4e-05,
-    "visa": 4.5e-05
+    "visa": 4.4e-05
    },
    "MOP": {
     "unionpay": 0.12424242,
     "jcb": 0.12386969,
     "mastercard": 0.123962,
-    "visa": 0.124061
+    "visa": 0.12405
    },
    "MYR": {
     "unionpay": 0.24069576,
     "jcb": 0.23896775,
     "mastercard": 0.239981,
-    "visa": 0.240384
+    "visa": 0.240067
    },
    "NOK": {
     "unionpay": 0.10165701,
     "jcb": 0.1012837,
     "mastercard": 0.101646,
-    "visa": 0.102621
+    "visa": 0.101732
    },
    "NZD": {
     "unionpay": 0.54053106,
     "jcb": 0.538895,
     "mastercard": 0.5405,
-    "visa": 0.544099
+    "visa": 0.540499
    },
    "PHP": {
     "unionpay": 0.01566259,
     "jcb": 0.01561915,
     "mastercard": 0.015673,
-    "visa": 0.015604
+    "visa": 0.015633
    },
    "RUB": {
     "unionpay": 0.01216736,
     "jcb": 0.01210652,
     "mastercard": 0.012108,
-    "visa": 0.012109
+    "visa": 0.012108
    },
    "SEK": {
     "unionpay": 0.09680526,
     "jcb": 0.09648268,
     "mastercard": 0.09683,
-    "visa": 0.097149
+    "visa": 0.09683
    },
    "SGD": {
     "unionpay": 0.7746739,
     "jcb": 0.77240595,
     "mastercard": 0.773395,
-    "visa": 0.773694
+    "visa": 0.773753
    },
    "THB": {
     "unionpay": 0.02959256,
     "jcb": 0.02961003,
     "mastercard": 0.029595,
-    "visa": 0.029598
+    "visa": 0.029614
    },
    "VND": {
     "unionpay": 3.815e-05,
@@ -799,7 +799,7 @@
     "unionpay": 0.05767801,
     "jcb": 0.05751423,
     "mastercard": 0.057662,
-    "visa": 0.057891
+    "visa": 0.057662
    }
   },
   "JPY": {
@@ -807,139 +807,139 @@
     "unionpay": 107.39012928,
     "jcb": 106.54576191,
     "mastercard": 106.3502245,
-    "visa": 106.502082
+    "visa": 106.33402822
    },
    "CAD": {
     "unionpay": 113.55550833,
     "jcb": 112.75871661,
     "mastercard": 113.14416292,
-    "visa": 112.55429212
+    "visa": 113.14400257
    },
    "CHF": {
     "unionpay": 189.95356718,
     "jcb": 188.67778527,
     "mastercard": 188.92463117,
-    "visa": 189.08327995
+    "visa": 189.01347017
    },
    "CNY": {
     "unionpay": 24.25065477,
     "jcb": 24.22264702,
     "mastercard": 24.05163566,
-    "visa": 24.05156951
+    "visa": 24.06109686
    },
    "DKK": {
     "unionpay": 23.44600211,
     "jcb": 23.28475879,
     "mastercard": 23.30388069,
-    "visa": 23.24503523
+    "visa": 23.30388069
    },
    "EUR": {
     "unionpay": 175.2077978,
     "jcb": 174.01031998,
     "mastercard": 174.18216806,
-    "visa": 173.71860987
+    "visa": 174.1820077
    },
    "GBP": {
     "unionpay": 210.08892971,
     "jcb": 208.6484627,
     "mastercard": 208.77148813,
-    "visa": 208.58408072
+    "visa": 208.77148813
    },
    "HKD": {
     "unionpay": 20.67932419,
     "jcb": 20.53403444,
     "mastercard": 20.4748236,
-    "visa": 20.44971172
+    "visa": 20.4748236
    },
    "IDR": {
     "unionpay": 0.00881994,
     "jcb": 0.00875446,
     "mastercard": 0.0086594,
-    "visa": 0.0086483
+    "visa": 0.0086594
    },
    "KRW": {
     "unionpay": 0.12294905,
     "jcb": 0.12249815,
     "mastercard": 0.12203335,
-    "visa": 0.12155669
+    "visa": 0.12203335
    },
    "LAK": {
     "unionpay": 0.00716288,
     "jcb": 0.00711331,
     "mastercard": 0.00705581,
-    "visa": 0.00720692
+    "visa": 0.00705581
    },
    "MOP": {
     "unionpay": 20.07300733,
     "jcb": 19.93410133,
     "mastercard": 19.87844772,
-    "visa": 19.86883408
+    "visa": 19.89255933
    },
    "MYR": {
     "unionpay": 38.88758606,
     "jcb": 38.45660286,
     "mastercard": 38.48316228,
-    "visa": 38.49839846
+    "visa": 38.49695318
    },
    "NOK": {
     "unionpay": 16.42403545,
     "jcb": 16.29938327,
     "mastercard": 16.29987171,
-    "visa": 16.43513773
+    "visa": 16.3136626
    },
    "NZD": {
     "unionpay": 87.32994974,
     "jcb": 86.72329459,
     "mastercard": 86.6741501,
-    "visa": 87.13949391
+    "visa": 86.67398974
    },
    "PHP": {
     "unionpay": 2.53049944,
     "jcb": 2.51355808,
     "mastercard": 2.51330981,
-    "visa": 2.49903908
+    "visa": 2.50689545
    },
    "RUB": {
     "unionpay": 1.96579805,
     "jcb": 1.94827851,
     "mastercard": 1.94162925,
-    "visa": 1.93930173
+    "visa": 1.94162925
    },
    "SEK": {
     "unionpay": 15.6401722,
     "jcb": 15.52676405,
     "mastercard": 15.52758178,
-    "visa": 15.55877643
+    "visa": 15.52758178
    },
    "SGD": {
     "unionpay": 125.15882461,
     "jcb": 124.30174502,
     "mastercard": 124.02100706,
-    "visa": 123.90999359
+    "visa": 124.07841565
    },
    "THB": {
     "unionpay": 4.78106952,
     "jcb": 4.76508291,
     "mastercard": 4.74583066,
-    "visa": 4.74023062
+    "visa": 4.74887749
    },
    "USD": {
     "unionpay": 161.56324,
     "jcb": 160.928,
     "mastercard": 160.35920462,
-    "visa": 160.1537476
+    "visa": 160.35920462
    },
    "VND": {
     "unionpay": 0.00616298,
     "jcb": 0.00612033,
     "mastercard": 0.00609365,
-    "visa": 0.00608584
+    "visa": 0.00609365
    },
    "ZAR": {
     "unionpay": 9.31864588,
     "jcb": 9.25565077,
     "mastercard": 9.24663246,
-    "visa": 9.2714606
+    "visa": 9.24663246
    }
   }
  },
@@ -1081,88 +1081,88 @@
   },
   "abc": {
    "GBP": {
-    "hui_buy": 8.62919,
-    "chao_buy": 8.62919,
-    "hui_sell": 8.68981,
-    "chao_sell": 8.68981,
-    "time": "2026-12-05 06:03:41"
+    "hui_buy": 8.6267,
+    "chao_buy": 8.6267,
+    "hui_sell": 8.6873,
+    "chao_sell": 8.6873,
+    "time": "2026-12-05 16:06:44"
    },
    "HKD": {
-    "hui_buy": 0.84888,
-    "chao_buy": 0.84888,
-    "hui_sell": 0.85229,
-    "chao_sell": 0.85229,
-    "time": "2026-12-05 06:03:41"
+    "hui_buy": 0.84912,
+    "chao_buy": 0.84912,
+    "hui_sell": 0.85253,
+    "chao_sell": 0.85253,
+    "time": "2026-12-05 16:06:44"
    },
    "USD": {
-    "hui_buy": 6.65067,
-    "chao_buy": 6.65067,
-    "hui_sell": 6.67866,
-    "chao_sell": 6.67866,
-    "time": "2026-12-05 06:03:41"
+    "hui_buy": 6.65257,
+    "chao_buy": 6.65257,
+    "hui_sell": 6.68056,
+    "chao_sell": 6.68056,
+    "time": "2026-12-05 16:06:44"
    },
    "CHF": {
-    "hui_buy": 7.7935,
-    "chao_buy": 7.7935,
-    "hui_sell": 7.8561,
-    "chao_sell": 7.8561,
-    "time": "2026-12-05 06:03:41"
+    "hui_buy": 7.78748,
+    "chao_buy": 7.78748,
+    "hui_sell": 7.85003,
+    "chao_sell": 7.85003,
+    "time": "2026-12-05 16:06:44"
    },
    "SGD": {
-    "hui_buy": 5.12734,
-    "chao_buy": 5.12734,
-    "hui_sell": 5.16336,
-    "chao_sell": 5.16336,
-    "time": "2026-12-05 06:03:41"
+    "hui_buy": 5.12764,
+    "chao_buy": 5.12764,
+    "hui_sell": 5.16366,
+    "chao_sell": 5.16366,
+    "time": "2026-12-05 16:06:44"
    },
    "SEK": {
-    "hui_buy": 0.64023,
-    "chao_buy": 0.64023,
-    "hui_sell": 0.64537,
-    "chao_sell": 0.64537,
-    "time": "2026-12-05 06:03:41"
+    "hui_buy": 0.64043,
+    "chao_buy": 0.64043,
+    "hui_sell": 0.64557,
+    "chao_sell": 0.64557,
+    "time": "2026-12-05 16:06:44"
    },
    "DKK": {
-    "hui_buy": 0.96184,
-    "chao_buy": 0.96184,
-    "hui_sell": 0.96956,
-    "chao_sell": 0.96956,
-    "time": "2026-12-05 06:03:41"
+    "hui_buy": 0.96189,
+    "chao_buy": 0.96189,
+    "hui_sell": 0.96961,
+    "chao_sell": 0.96961,
+    "time": "2026-12-05 16:06:44"
    },
    "NOK": {
-    "hui_buy": 0.66931,
-    "chao_buy": 0.66931,
-    "hui_sell": 0.67469,
-    "chao_sell": 0.67469,
-    "time": "2026-12-05 06:03:41"
+    "hui_buy": 0.66976,
+    "chao_buy": 0.66976,
+    "hui_sell": 0.67514,
+    "chao_sell": 0.67514,
+    "time": "2026-12-05 16:06:44"
    },
    "JPY": {
     "hui_buy": 0.04133,
     "chao_buy": 0.04133,
     "hui_sell": 0.04162,
     "chao_sell": 0.04162,
-    "time": "2026-12-05 06:03:41"
+    "time": "2026-12-05 16:06:44"
    },
    "CAD": {
-    "hui_buy": 4.6694,
-    "chao_buy": 4.6694,
-    "hui_sell": 4.7069,
-    "chao_sell": 4.7069,
-    "time": "2026-12-05 06:03:41"
+    "hui_buy": 4.66417,
+    "chao_buy": 4.66417,
+    "hui_sell": 4.70163,
+    "chao_sell": 4.70163,
+    "time": "2026-12-05 16:06:44"
    },
    "AUD": {
-    "hui_buy": 4.37289,
-    "chao_buy": 4.37289,
-    "hui_sell": 4.40361,
-    "chao_sell": 4.40361,
-    "time": "2026-12-05 06:03:41"
+    "hui_buy": 4.37314,
+    "chao_buy": 4.37314,
+    "hui_sell": 4.40386,
+    "chao_sell": 4.40386,
+    "time": "2026-12-05 16:06:44"
    },
    "EUR": {
-    "hui_buy": 7.19254,
-    "chao_buy": 7.19254,
-    "hui_sell": 7.24306,
-    "chao_sell": 7.24306,
-    "time": "2026-12-05 06:03:41"
+    "hui_buy": 7.19224,
+    "chao_buy": 7.19224,
+    "hui_sell": 7.24276,
+    "chao_sell": 7.24276,
+    "time": "2026-12-05 16:06:44"
    },
    "VND": {
     "hui_buy": 0.00028,
@@ -1193,18 +1193,18 @@
     "time": "2022-03-18 00:01:37"
    },
    "MOP": {
-    "hui_buy": 0.82375,
-    "chao_buy": 0.82375,
-    "hui_sell": 0.82705,
-    "chao_sell": 0.82705,
-    "time": "2026-12-05 06:03:41"
+    "hui_buy": 0.82395,
+    "chao_buy": 0.82395,
+    "hui_sell": 0.82725,
+    "chao_sell": 0.82725,
+    "time": "2026-12-05 16:06:44"
    },
    "THB": {
-    "hui_buy": 0.19533,
-    "chao_buy": 0.19533,
-    "hui_sell": 0.1969,
-    "chao_sell": 0.1969,
-    "time": "2026-12-05 06:03:41"
+    "hui_buy": 0.1953,
+    "chao_buy": 0.1953,
+    "hui_sell": 0.19687,
+    "chao_sell": 0.19687,
+    "time": "2026-12-05 16:06:44"
    },
    "NZD": {
     "hui_buy": 4.3625,
@@ -1218,7 +1218,7 @@
     "chao_buy": 0.00487,
     "hui_sell": 0.00524,
     "chao_sell": 0.00524,
-    "time": "2026-12-05 06:03:41"
+    "time": "2026-12-05 16:06:44"
    }
   },
   "boc": {
@@ -1227,161 +1227,161 @@
     "chao_buy": 4.3757,
     "hui_sell": 4.4104,
     "chao_sell": 4.4104,
-    "time": "2026-12-05 05:55:43"
+    "time": "2026-12-05 10:30:00"
    },
    "CAD": {
     "hui_buy": 4.6682,
     "chao_buy": 4.6682,
     "hui_sell": 4.7049,
     "chao_sell": 4.7049,
-    "time": "2026-12-05 05:55:43"
+    "time": "2026-12-05 10:30:00"
    },
    "CHF": {
     "hui_buy": 7.7868,
     "chao_buy": 7.7868,
     "hui_sell": 7.847,
     "chao_sell": 7.847,
-    "time": "2026-12-05 05:55:43"
+    "time": "2026-12-05 10:30:00"
    },
    "DKK": {
     "hui_buy": 0.9621,
     "chao_buy": 0.9621,
     "hui_sell": 0.9699,
     "chao_sell": 0.9699,
-    "time": "2026-12-05 05:55:43"
+    "time": "2026-12-05 10:30:00"
    },
    "EUR": {
     "hui_buy": 7.193,
     "chao_buy": 7.193,
     "hui_sell": 7.2457,
     "chao_sell": 7.2457,
-    "time": "2026-12-05 05:55:43"
+    "time": "2026-12-05 10:30:00"
    },
    "GBP": {
     "hui_buy": 8.6294,
     "chao_buy": 8.6294,
     "hui_sell": 8.6935,
     "chao_sell": 8.6935,
-    "time": "2026-12-05 05:55:43"
+    "time": "2026-12-05 10:30:00"
    },
    "HKD": {
     "hui_buy": 0.8492,
     "chao_buy": 0.8492,
     "hui_sell": 0.8526,
     "chao_sell": 0.8526,
-    "time": "2026-12-05 05:55:43"
+    "time": "2026-12-05 10:30:00"
    },
    "IDR": {
     "hui_buy": 0.000358,
     "chao_buy": 0.000358,
     "hui_sell": 0.000366,
     "chao_sell": 0.000366,
-    "time": "2026-12-05 05:55:43"
+    "time": "2026-12-05 10:30:00"
    },
    "JPY": {
     "hui_buy": 0.041315,
     "chao_buy": 0.041315,
     "hui_sell": 0.041635,
     "chao_sell": 0.041635,
-    "time": "2026-12-05 05:55:43"
+    "time": "2026-12-05 10:30:00"
    },
    "KRW": {
     "hui_buy": 0.005022,
     "chao_buy": 0.005022,
     "hui_sell": 0.005127,
     "chao_sell": 0.005127,
-    "time": "2026-12-05 05:55:43"
+    "time": "2026-12-05 10:30:00"
    },
    "MOP": {
     "hui_buy": 0.8244,
     "chao_buy": 0.8244,
     "hui_sell": 0.8282,
     "chao_sell": 0.8282,
-    "time": "2026-12-05 05:55:43"
+    "time": "2026-12-05 10:30:00"
    },
    "MYR": {
     "hui_buy": 1.586,
     "chao_buy": null,
     "hui_sell": 1.6004,
     "chao_sell": null,
-    "time": "2026-12-05 05:55:43"
+    "time": "2026-12-05 10:30:00"
    },
    "NOK": {
     "hui_buy": 0.6692,
     "chao_buy": 0.6692,
     "hui_sell": 0.6746,
     "chao_sell": 0.6746,
-    "time": "2026-12-05 05:55:43"
+    "time": "2026-12-05 10:30:00"
    },
    "NZD": {
     "hui_buy": 3.5735,
     "chao_buy": 3.5735,
     "hui_sell": 3.6004,
     "chao_sell": 3.6004,
-    "time": "2026-12-05 05:55:43"
+    "time": "2026-12-05 10:30:00"
    },
    "PHP": {
     "hui_buy": 0.1032,
     "chao_buy": 0.1032,
     "hui_sell": 0.1052,
     "chao_sell": 0.1052,
-    "time": "2026-12-05 05:55:43"
+    "time": "2026-12-05 10:30:00"
    },
    "RUB": {
     "hui_buy": 0.0761,
     "chao_buy": 0.0761,
     "hui_sell": 0.08,
     "chao_sell": 0.08,
-    "time": "2026-12-05 05:55:43"
+    "time": "2026-12-05 10:30:00"
    },
    "SEK": {
     "hui_buy": 0.6401,
     "chao_buy": 0.6401,
     "hui_sell": 0.6453,
     "chao_sell": 0.6453,
-    "time": "2026-12-05 05:55:43"
+    "time": "2026-12-05 10:30:00"
    },
    "SGD": {
     "hui_buy": 5.1264,
     "chao_buy": 5.1264,
     "hui_sell": 5.165,
     "chao_sell": 5.165,
-    "time": "2026-12-05 05:55:43"
+    "time": "2026-12-05 10:30:00"
    },
    "THB": {
     "hui_buy": 0.1955,
     "chao_buy": 0.1955,
     "hui_sell": 0.1971,
     "chao_sell": 0.1971,
-    "time": "2026-12-05 05:55:43"
+    "time": "2026-12-05 10:30:00"
    },
    "TWD": {
     "hui_buy": null,
     "chao_buy": 0.1934,
     "hui_sell": null,
     "chao_sell": 0.2119,
-    "time": "2026-12-05 05:55:43"
+    "time": "2026-12-05 10:30:00"
    },
    "USD": {
     "hui_buy": 6.6548,
     "chao_buy": 6.6548,
     "hui_sell": 6.6828,
     "chao_sell": 6.6828,
-    "time": "2026-12-05 05:55:43"
+    "time": "2026-12-05 10:30:00"
    },
    "VND": {
     "hui_buy": null,
     "chao_buy": 0.000242,
     "hui_sell": null,
     "chao_sell": 0.000268,
-    "time": "2026-12-05 05:55:43"
+    "time": "2026-12-05 10:30:00"
    },
    "ZAR": {
     "hui_buy": 0.3807,
     "chao_buy": 0.3807,
     "hui_sell": 0.3851,
     "chao_sell": 0.3851,
-    "time": "2026-12-05 05:55:43"
+    "time": "2026-12-05 10:30:00"
    }
   },
   "ccb": {
@@ -1390,133 +1390,133 @@
     "chao_buy": 6.6534,
     "hui_sell": 6.6881,
     "chao_sell": 6.6881,
-    "time": "2026-12-05 05:50:02"
+    "time": "2026-12-05 15:33:34"
    },
    "EUR": {
     "hui_buy": 7.2142,
     "chao_buy": 7.2142,
     "hui_sell": 7.2627,
     "chao_sell": 7.2627,
-    "time": "2026-12-05 05:57:56"
+    "time": "2026-12-05 15:33:34"
    },
    "JPY": {
     "hui_buy": 0.041421,
     "chao_buy": 0.041421,
     "hui_sell": 0.041736,
     "chao_sell": 0.041736,
-    "time": "2026-12-05 05:58:02"
+    "time": "2026-12-05 15:33:34"
    },
    "GBP": {
     "hui_buy": 8.6361,
     "chao_buy": 8.6361,
     "hui_sell": 8.6967,
     "chao_sell": 8.6967,
-    "time": "2026-12-05 05:58:08"
+    "time": "2026-12-05 15:33:34"
    },
    "AUD": {
     "hui_buy": 4.3889,
     "chao_buy": 4.3889,
     "hui_sell": 4.4197,
     "chao_sell": 4.4197,
-    "time": "2026-12-05 05:58:06"
+    "time": "2026-12-05 15:33:34"
    },
    "CHF": {
     "hui_buy": 7.797,
     "chao_buy": 7.797,
     "hui_sell": 7.8557,
     "chao_sell": 7.8557,
-    "time": "2026-12-05 05:57:31"
+    "time": "2026-12-05 15:33:34"
    },
    "CAD": {
     "hui_buy": 4.6789,
     "chao_buy": 4.6789,
     "hui_sell": 4.7141,
     "chao_sell": 4.7141,
-    "time": "2026-12-05 05:58:04"
+    "time": "2026-12-05 15:33:34"
    },
    "HKD": {
     "hui_buy": 0.8499,
     "chao_buy": 0.8499,
     "hui_sell": 0.8533,
     "chao_sell": 0.8533,
-    "time": "2026-12-05 05:58:06"
+    "time": "2026-12-05 15:33:34"
    },
    "SGD": {
     "hui_buy": 5.1313,
     "chao_buy": 5.1313,
     "hui_sell": 5.1673,
     "chao_sell": 5.1673,
-    "time": "2026-12-05 05:57:59"
+    "time": "2026-12-05 15:33:34"
    },
    "KRW": {
     "hui_buy": 0.005044,
     "chao_buy": 0.005044,
     "hui_sell": 0.005097,
     "chao_sell": 0.005097,
-    "time": "2026-12-05 05:58:01"
+    "time": "2026-12-05 15:33:34"
    },
    "DKK": {
     "hui_buy": 0.9632,
     "chao_buy": 0.9632,
     "hui_sell": 0.9705,
     "chao_sell": 0.9705,
-    "time": "2026-12-05 05:58:05"
+    "time": "2026-12-05 15:33:34"
    },
    "SEK": {
     "hui_buy": 0.6408,
     "chao_buy": 0.6408,
     "hui_sell": 0.6457,
     "chao_sell": 0.6457,
-    "time": "2026-12-05 05:58:06"
+    "time": "2026-12-05 15:33:34"
    },
    "NOK": {
     "hui_buy": 0.67,
     "chao_buy": 0.67,
     "hui_sell": 0.6751,
     "chao_sell": 0.6751,
-    "time": "2026-12-05 05:58:06"
+    "time": "2026-12-05 15:33:34"
    },
    "NZD": {
     "hui_buy": 3.5751,
     "chao_buy": 3.5751,
     "hui_sell": 3.6021,
     "chao_sell": 3.6021,
-    "time": "2026-12-05 05:58:08"
+    "time": "2026-12-05 15:33:34"
    },
    "MOP": {
     "hui_buy": 0.8247,
     "chao_buy": 0.8247,
     "hui_sell": 0.8281,
     "chao_sell": 0.8281,
-    "time": "2026-12-05 05:50:02"
+    "time": "2026-12-05 15:33:34"
    },
    "MYR": {
     "hui_buy": 1.5858,
     "chao_buy": 1.5858,
     "hui_sell": 1.6002,
     "chao_sell": 1.6002,
-    "time": "2026-12-05 05:50:02"
+    "time": "2026-12-05 15:33:34"
    },
    "THB": {
     "hui_buy": 0.1954,
     "chao_buy": 0.1954,
     "hui_sell": 0.1967,
     "chao_sell": 0.1967,
-    "time": "2026-12-05 05:57:43"
+    "time": "2026-12-05 15:33:34"
    },
    "ZAR": {
     "hui_buy": 0.3812,
     "chao_buy": 0.3812,
     "hui_sell": 0.385,
     "chao_sell": 0.385,
-    "time": "2026-12-05 05:58:05"
+    "time": "2026-12-05 15:33:34"
    },
    "RUB": {
     "hui_buy": 0.0785,
     "chao_buy": 0.0785,
     "hui_sell": 0.0817,
     "chao_sell": 0.0817,
-    "time": "2026-12-05 05:50:02"
+    "time": "2026-12-05 15:33:34"
    }
   },
   "bocom": {
@@ -1525,147 +1525,147 @@
     "chao_buy": 0.849,
     "hui_sell": 0.8529,
     "chao_sell": 0.8529,
-    "time": "2026-12-04 22:55"
+    "time": "2026-12-05 15:55"
    },
    "MOP": {
     "hui_buy": 0.8243,
     "chao_buy": 0.8243,
     "hui_sell": 0.8275,
     "chao_sell": 0.8275,
-    "time": "2026-12-04 22:55"
+    "time": "2026-12-05 15:55"
    },
    "USD": {
-    "hui_buy": 6.6537,
-    "chao_buy": 6.6537,
-    "hui_sell": 6.6822,
-    "chao_sell": 6.6822,
-    "time": "2026-12-04 22:55"
+    "hui_buy": 6.6539,
+    "chao_buy": 6.6539,
+    "hui_sell": 6.6824,
+    "chao_sell": 6.6824,
+    "time": "2026-12-05 15:55"
    },
    "EUR": {
-    "hui_buy": 7.1962,
-    "chao_buy": 7.1962,
-    "hui_sell": 7.251,
-    "chao_sell": 7.251,
-    "time": "2026-12-04 22:55"
+    "hui_buy": 7.1935,
+    "chao_buy": 7.1935,
+    "hui_sell": 7.2482,
+    "chao_sell": 7.2482,
+    "time": "2026-12-05 15:55"
    },
    "TWD": {
     "hui_buy": null,
-    "chao_buy": 0.1937,
+    "chao_buy": 0.1936,
     "hui_sell": null,
-    "chao_sell": 0.2097,
-    "time": "2026-12-04 22:55"
+    "chao_sell": 0.2096,
+    "time": "2026-12-05 15:55"
    },
    "SGD": {
-    "hui_buy": 5.1304,
-    "chao_buy": 5.1304,
-    "hui_sell": 5.1695,
-    "chao_sell": 5.1695,
-    "time": "2026-12-04 22:55"
+    "hui_buy": 5.1277,
+    "chao_buy": 5.1277,
+    "hui_sell": 5.1667,
+    "chao_sell": 5.1667,
+    "time": "2026-12-05 15:55"
    },
    "JPY": {
-    "hui_buy": 0.041356,
-    "chao_buy": 0.041356,
-    "hui_sell": 0.041672,
-    "chao_sell": 0.041672,
-    "time": "2026-12-04 22:55"
+    "hui_buy": 0.041348,
+    "chao_buy": 0.041348,
+    "hui_sell": 0.041664,
+    "chao_sell": 0.041664,
+    "time": "2026-12-05 15:55"
    },
    "THB": {
     "hui_buy": 0.1955,
     "chao_buy": 0.1955,
     "hui_sell": 0.1969,
     "chao_sell": 0.1969,
-    "time": "2026-12-04 22:55"
+    "time": "2026-12-05 15:55"
    },
    "PHP": {
     "hui_buy": null,
     "chao_buy": 0.1037,
     "hui_sell": null,
     "chao_sell": 0.1045,
-    "time": "2026-12-04 22:55"
+    "time": "2026-12-05 15:55"
    },
    "KRW": {
     "hui_buy": null,
-    "chao_buy": 0.00504,
-    "hui_sell": 0.005096,
-    "chao_sell": 0.005096,
-    "time": "2026-12-04 22:55"
+    "chao_buy": 0.005035,
+    "hui_sell": 0.005091,
+    "chao_sell": 0.005091,
+    "time": "2026-12-05 15:55"
    },
    "GBP": {
-    "hui_buy": 8.6313,
-    "chao_buy": 8.6313,
-    "hui_sell": 8.6971,
-    "chao_sell": 8.6971,
-    "time": "2026-12-04 22:55"
+    "hui_buy": 8.6296,
+    "chao_buy": 8.6296,
+    "hui_sell": 8.6954,
+    "chao_sell": 8.6954,
+    "time": "2026-12-05 15:55"
    },
    "CAD": {
-    "hui_buy": 4.6758,
-    "chao_buy": 4.6758,
-    "hui_sell": 4.716,
-    "chao_sell": 4.716,
-    "time": "2026-12-04 22:55"
+    "hui_buy": 4.6692,
+    "chao_buy": 4.6692,
+    "hui_sell": 4.7094,
+    "chao_sell": 4.7094,
+    "time": "2026-12-05 15:55"
    },
    "AUD": {
-    "hui_buy": 4.3805,
-    "chao_buy": 4.3805,
-    "hui_sell": 4.4138,
-    "chao_sell": 4.4138,
-    "time": "2026-12-04 22:55"
+    "hui_buy": 4.3719,
+    "chao_buy": 4.3719,
+    "hui_sell": 4.4051,
+    "chao_sell": 4.4051,
+    "time": "2026-12-05 15:55"
    },
    "CHF": {
-    "hui_buy": 7.8021,
-    "chao_buy": 7.8021,
-    "hui_sell": 7.8694,
-    "chao_sell": 7.8694,
-    "time": "2026-12-04 22:55"
+    "hui_buy": 7.7946,
+    "chao_buy": 7.7946,
+    "hui_sell": 7.8618,
+    "chao_sell": 7.8618,
+    "time": "2026-12-05 15:55"
    },
    "SEK": {
-    "hui_buy": 0.6405,
+    "hui_buy": 0.6404,
     "chao_buy": null,
-    "hui_sell": 0.6455,
+    "hui_sell": 0.6454,
     "chao_sell": null,
-    "time": "2026-12-04 22:55"
+    "time": "2026-12-05 15:55"
    },
    "DKK": {
-    "hui_buy": 0.9625,
+    "hui_buy": 0.962,
     "chao_buy": null,
-    "hui_sell": 0.9701,
+    "hui_sell": 0.9696,
     "chao_sell": null,
-    "time": "2026-12-04 22:55"
+    "time": "2026-12-05 15:55"
    },
    "NOK": {
-    "hui_buy": 0.6692,
+    "hui_buy": 0.6695,
     "chao_buy": null,
-    "hui_sell": 0.6744,
+    "hui_sell": 0.6747,
     "chao_sell": null,
-    "time": "2026-12-04 22:55"
+    "time": "2026-12-05 15:55"
    },
    "NZD": {
-    "hui_buy": 3.5751,
-    "chao_buy": 3.5751,
-    "hui_sell": 3.6037,
-    "chao_sell": 3.6037,
-    "time": "2026-12-04 22:55"
+    "hui_buy": 3.5722,
+    "chao_buy": 3.5722,
+    "hui_sell": 3.6008,
+    "chao_sell": 3.6008,
+    "time": "2026-12-05 15:55"
    },
    "MYR": {
     "hui_buy": null,
-    "chao_buy": 1.5865,
+    "chao_buy": 1.5866,
     "hui_sell": null,
-    "chao_sell": 1.5991,
-    "time": "2026-12-04 22:55"
+    "chao_sell": 1.5992,
+    "time": "2026-12-05 15:55"
    },
    "IDR": {
     "hui_buy": 0.00036,
     "chao_buy": null,
     "hui_sell": 0.000363,
     "chao_sell": null,
-    "time": "2026-12-04 22:55"
+    "time": "2026-12-05 15:55"
    },
    "ZAR": {
-    "hui_buy": 0.3818,
+    "hui_buy": 0.3811,
     "chao_buy": null,
-    "hui_sell": 0.3848,
+    "hui_sell": 0.3841,
     "chao_sell": null,
-    "time": "2026-12-04 22:55"
+    "time": "2026-12-05 15:55"
    }
   },
   "cib": {
@@ -1674,114 +1674,114 @@
     "hui_sell": 7.2495,
     "chao_buy": 6.9644,
     "chao_sell": 7.2459,
-    "time": "2026-12-05 06:03:28"
+    "time": "2026-12-05 08:00:00"
    },
    "TWD": {
     "hui_buy": 0.1976,
     "hui_sell": 0.2097,
     "chao_buy": 0.1976,
     "chao_sell": 0.2097,
-    "time": "2026-12-05 06:03:28"
+    "time": "2026-12-05 08:00:00"
    },
    "GBP": {
     "hui_buy": 8.6257,
     "hui_sell": 8.695,
     "chao_buy": 8.353,
     "chao_sell": 8.6906,
-    "time": "2026-12-05 06:03:28"
+    "time": "2026-12-05 08:00:00"
    },
    "HKD": {
     "hui_buy": 0.8494,
     "hui_sell": 0.8526,
     "chao_buy": 0.8422,
     "chao_sell": 0.8524,
-    "time": "2026-12-05 06:03:28"
+    "time": "2026-12-05 08:00:00"
    },
    "USD": {
     "hui_buy": 6.6544,
     "hui_sell": 6.6798,
     "chao_buy": 6.5984,
     "chao_sell": 6.6784,
-    "time": "2026-12-05 06:03:28"
+    "time": "2026-12-05 08:00:00"
    },
    "CHF": {
     "hui_buy": 7.79,
     "hui_sell": 7.8526,
     "chao_buy": 7.5438,
     "chao_sell": 7.8487,
-    "time": "2026-12-05 06:03:28"
+    "time": "2026-12-05 08:00:00"
    },
    "JPY": {
     "hui_buy": 0.0413,
     "hui_sell": 0.0417,
     "chao_buy": 0.04,
     "chao_sell": 0.0416,
-    "time": "2026-12-05 06:03:28"
+    "time": "2026-12-05 08:00:00"
    },
    "CAD": {
-    "hui_buy": 4.666,
-    "hui_sell": 4.7035,
-    "chao_buy": 4.5185,
-    "chao_sell": 4.7011,
-    "time": "2026-12-05 06:03:28"
+    "hui_buy": 4.6658,
+    "hui_sell": 4.7033,
+    "chao_buy": 4.5183,
+    "chao_sell": 4.7009,
+    "time": "2026-12-05 08:00:00"
    },
    "KRW": {
     "hui_buy": 0.005,
     "hui_sell": 0.0051,
     "chao_buy": 0.0049,
     "chao_sell": 0.0051,
-    "time": "2026-12-05 06:03:28"
+    "time": "2026-12-05 08:00:00"
    },
    "AUD": {
     "hui_buy": 4.3729,
     "hui_sell": 4.408,
     "chao_buy": 4.2347,
     "chao_sell": 4.4059,
-    "time": "2026-12-05 06:03:28"
+    "time": "2026-12-05 08:00:00"
    },
    "THB": {
     "hui_buy": 0.1953,
     "hui_sell": 0.1969,
     "chao_buy": 0.1892,
     "chao_sell": 0.1969,
-    "time": "2026-12-05 06:03:28"
+    "time": "2026-12-05 08:00:00"
    },
    "SGD": {
     "hui_buy": 5.1268,
     "hui_sell": 5.168,
     "chao_buy": 4.9647,
     "chao_sell": 5.1654,
-    "time": "2026-12-05 06:03:28"
+    "time": "2026-12-05 08:00:00"
    },
    "SEK": {
     "hui_buy": 0.6406,
     "hui_sell": 0.6458,
     "chao_buy": 0.6204,
     "chao_sell": 0.6455,
-    "time": "2026-12-05 06:03:28"
+    "time": "2026-12-05 08:00:00"
    },
    "NZD": {
     "hui_buy": 3.5732,
     "hui_sell": 3.6019,
     "chao_buy": 3.4603,
     "chao_sell": 3.6001,
-    "time": "2026-12-05 06:03:28"
+    "time": "2026-12-05 08:00:00"
    }
   },
   "citic": {
    "HKD": {
-    "hui_buy": 0.84888,
+    "hui_buy": 0.84891,
     "chao_buy": null,
-    "hui_sell": 0.8525,
+    "hui_sell": 0.85247,
     "chao_sell": null,
-    "time": "2026-12-05 05:46"
+    "time": "2026-12-05 07:59"
    },
    "MOP": {
     "hui_buy": 0.8228,
     "chao_buy": null,
     "hui_sell": 0.8285,
     "chao_sell": null,
-    "time": "2026-12-05 05:37"
+    "time": "2026-12-05 06:29"
    },
    "USD": {
     "hui_buy": 6.6525,
@@ -1791,95 +1791,95 @@
     "time": "2026-12-05 03:00"
    },
    "EUR": {
-    "hui_buy": 7.1919,
+    "hui_buy": 7.1879,
     "chao_buy": null,
-    "hui_sell": 7.2435,
+    "hui_sell": 7.2455,
     "chao_sell": null,
-    "time": "2026-12-05 05:46"
+    "time": "2026-12-05 05:59"
    },
    "SGD": {
-    "hui_buy": 5.1241,
+    "hui_buy": 5.1221,
     "chao_buy": null,
-    "hui_sell": 5.1667,
+    "hui_sell": 5.1719,
     "chao_sell": null,
-    "time": "2026-12-05 05:46"
+    "time": "2026-12-05 15:28"
    },
    "JPY": {
-    "hui_buy": 0.041252,
+    "hui_buy": 0.041234,
     "chao_buy": null,
-    "hui_sell": 0.041691,
+    "hui_sell": 0.041704,
     "chao_sell": null,
-    "time": "2026-12-05 05:46"
+    "time": "2026-12-05 05:59"
    },
    "THB": {
-    "hui_buy": 0.1936,
+    "hui_buy": 0.1933,
     "chao_buy": null,
-    "hui_sell": 0.1983,
+    "hui_sell": 0.1989,
     "chao_sell": null,
-    "time": "2026-12-05 05:46"
+    "time": "2026-12-05 05:59"
    },
    "KRW": {
     "hui_buy": 0.00501,
     "chao_buy": null,
-    "hui_sell": 0.005102,
+    "hui_sell": 0.005099,
     "chao_sell": null,
-    "time": "2026-12-05 05:46"
+    "time": "2026-12-05 05:59"
    },
    "GBP": {
-    "hui_buy": 8.6217,
+    "hui_buy": 8.6177,
     "chao_buy": null,
-    "hui_sell": 8.6921,
+    "hui_sell": 8.6961,
     "chao_sell": null,
-    "time": "2026-12-05 05:46"
+    "time": "2026-12-05 05:59"
    },
    "CAD": {
-    "hui_buy": 4.6616,
+    "hui_buy": 4.6584,
     "chao_buy": null,
-    "hui_sell": 4.7048,
+    "hui_sell": 4.7077,
     "chao_sell": null,
-    "time": "2026-12-05 05:46"
+    "time": "2026-12-05 06:00"
    },
    "AUD": {
-    "hui_buy": 4.3668,
+    "hui_buy": 4.3648,
     "chao_buy": null,
-    "hui_sell": 4.4079,
+    "hui_sell": 4.4132,
     "chao_sell": null,
-    "time": "2026-12-05 05:46"
+    "time": "2026-12-05 05:59"
    },
    "CHF": {
-    "hui_buy": 7.7883,
+    "hui_buy": 7.7727,
     "chao_buy": null,
-    "hui_sell": 7.8463,
+    "hui_sell": 7.8657,
     "chao_sell": null,
-    "time": "2026-12-05 05:46"
+    "time": "2026-12-05 15:25"
    },
    "SEK": {
-    "hui_buy": 0.6392,
+    "hui_buy": 0.6386,
     "chao_buy": null,
-    "hui_sell": 0.6455,
+    "hui_sell": 0.6461,
     "chao_sell": null,
-    "time": "2026-12-05 05:46"
+    "time": "2026-12-05 05:59"
    },
    "DKK": {
-    "hui_buy": 0.9615,
+    "hui_buy": 0.9609,
     "chao_buy": null,
-    "hui_sell": 0.9698,
+    "hui_sell": 0.9701,
     "chao_sell": null,
-    "time": "2026-12-05 05:46"
+    "time": "2026-12-05 05:59"
    },
    "NOK": {
-    "hui_buy": 0.6683,
+    "hui_buy": 0.6677,
     "chao_buy": null,
-    "hui_sell": 0.675,
+    "hui_sell": 0.6762,
     "chao_sell": null,
-    "time": "2026-12-05 05:46"
+    "time": "2026-12-05 05:59"
    },
    "NZD": {
-    "hui_buy": 3.5655,
+    "hui_buy": 3.5635,
     "chao_buy": null,
-    "hui_sell": 3.6038,
+    "hui_sell": 3.6085,
     "chao_sell": null,
-    "time": "2026-12-05 05:46"
+    "time": "2026-12-05 05:59"
    },
    "IDR": {
     "hui_buy": 0.000357,
@@ -1889,11 +1889,11 @@
     "time": "2026-12-05 03:00"
    },
    "ZAR": {
-    "hui_buy": 0.3807,
+    "hui_buy": 0.3806,
     "chao_buy": null,
-    "hui_sell": 0.3845,
+    "hui_sell": 0.3846,
     "chao_sell": null,
-    "time": "2026-12-05 05:46"
+    "time": "2026-12-05 05:59"
    }
   },
   "cgb": {
@@ -1902,283 +1902,283 @@
     "chao_buy": 0.8493,
     "hui_sell": 0.8523,
     "chao_sell": 0.8523,
-    "time": "2026-12-04 23:20"
+    "time": "2026-12-05 16:00"
    },
    "MOP": {
-    "hui_buy": 0.8246,
-    "chao_buy": 0.8246,
+    "hui_buy": 0.8245,
+    "chao_buy": 0.8245,
     "hui_sell": 0.8275,
     "chao_sell": 0.8275,
-    "time": "2026-12-04 23:20"
+    "time": "2026-12-05 16:00"
    },
    "USD": {
-    "hui_buy": 6.6531,
-    "chao_buy": 6.6531,
-    "hui_sell": 6.6771,
-    "chao_sell": 6.6771,
-    "time": "2026-12-04 23:20"
+    "hui_buy": 6.6534,
+    "chao_buy": 6.6534,
+    "hui_sell": 6.6774,
+    "chao_sell": 6.6774,
+    "time": "2026-12-05 16:00"
    },
    "EUR": {
-    "hui_buy": 7.1959,
-    "chao_buy": 7.1959,
-    "hui_sell": 7.2421,
-    "chao_sell": 7.2421,
-    "time": "2026-12-04 23:20"
+    "hui_buy": 7.1935,
+    "chao_buy": 7.1935,
+    "hui_sell": 7.2397,
+    "chao_sell": 7.2397,
+    "time": "2026-12-05 16:00"
    },
    "SGD": {
-    "hui_buy": 5.1311,
-    "chao_buy": 5.1311,
-    "hui_sell": 5.1641,
-    "chao_sell": 5.1641,
-    "time": "2026-12-04 23:20"
+    "hui_buy": 5.1309,
+    "chao_buy": 5.1309,
+    "hui_sell": 5.1639,
+    "chao_sell": 5.1639,
+    "time": "2026-12-05 16:00"
    },
    "JPY": {
-    "hui_buy": 0.041379,
-    "chao_buy": 0.041379,
-    "hui_sell": 0.041645,
-    "chao_sell": 0.041645,
-    "time": "2026-12-04 23:20"
+    "hui_buy": 0.041339,
+    "chao_buy": 0.041339,
+    "hui_sell": 0.041605,
+    "chao_sell": 0.041605,
+    "time": "2026-12-05 16:00"
    },
    "GBP": {
-    "hui_buy": 8.6336,
-    "chao_buy": 8.6336,
-    "hui_sell": 8.689,
-    "chao_sell": 8.689,
-    "time": "2026-12-04 23:20"
+    "hui_buy": 8.6293,
+    "chao_buy": 8.6293,
+    "hui_sell": 8.6847,
+    "chao_sell": 8.6847,
+    "time": "2026-12-05 16:00"
    },
    "CAD": {
-    "hui_buy": 4.6764,
-    "chao_buy": 4.6764,
-    "hui_sell": 4.7064,
-    "chao_sell": 4.7064,
-    "time": "2026-12-04 23:20"
+    "hui_buy": 4.6684,
+    "chao_buy": 4.6684,
+    "hui_sell": 4.6984,
+    "chao_sell": 4.6984,
+    "time": "2026-12-05 16:00"
    },
    "AUD": {
-    "hui_buy": 4.3783,
-    "chao_buy": 4.3783,
-    "hui_sell": 4.4064,
-    "chao_sell": 4.4064,
-    "time": "2026-12-04 23:20"
+    "hui_buy": 4.3744,
+    "chao_buy": 4.3744,
+    "hui_sell": 4.4025,
+    "chao_sell": 4.4025,
+    "time": "2026-12-05 16:00"
    },
    "CHF": {
-    "hui_buy": 7.8043,
-    "chao_buy": 7.8043,
-    "hui_sell": 7.8544,
-    "chao_sell": 7.8544,
-    "time": "2026-12-04 23:20"
+    "hui_buy": 7.7945,
+    "chao_buy": 7.7945,
+    "hui_sell": 7.8446,
+    "chao_sell": 7.8446,
+    "time": "2026-12-05 16:00"
    },
    "SEK": {
-    "hui_buy": 0.6408,
-    "chao_buy": 0.6408,
-    "hui_sell": 0.6449,
-    "chao_sell": 0.6449,
-    "time": "2026-12-04 23:20"
+    "hui_buy": 0.6404,
+    "chao_buy": 0.6404,
+    "hui_sell": 0.6445,
+    "chao_sell": 0.6445,
+    "time": "2026-12-05 16:00"
    },
    "DKK": {
-    "hui_buy": 0.9629,
-    "chao_buy": 0.9629,
-    "hui_sell": 0.9691,
-    "chao_sell": 0.9691,
-    "time": "2026-12-04 23:20"
+    "hui_buy": 0.9626,
+    "chao_buy": 0.9626,
+    "hui_sell": 0.9687,
+    "chao_sell": 0.9687,
+    "time": "2026-12-05 16:00"
    },
    "NOK": {
-    "hui_buy": 0.6693,
-    "chao_buy": 0.6693,
-    "hui_sell": 0.6736,
-    "chao_sell": 0.6736,
-    "time": "2026-12-04 23:20"
+    "hui_buy": 0.6697,
+    "chao_buy": 0.6697,
+    "hui_sell": 0.674,
+    "chao_sell": 0.674,
+    "time": "2026-12-05 16:00"
    },
    "NZD": {
-    "hui_buy": 3.5777,
-    "chao_buy": 3.5777,
-    "hui_sell": 3.6007,
-    "chao_sell": 3.6007,
-    "time": "2026-12-04 23:20"
+    "hui_buy": 3.5752,
+    "chao_buy": 3.5752,
+    "hui_sell": 3.5981,
+    "chao_sell": 3.5981,
+    "time": "2026-12-05 16:00"
    }
   },
   "pab": {
    "HKD": {
-    "hui_buy": 0.84894,
-    "chao_buy": 0.84216,
-    "hui_sell": 0.852648,
-    "chao_sell": 0.852648,
-    "time": "2026-12-05 05:46"
+    "hui_buy": 0.848865,
+    "chao_buy": 0.842086,
+    "hui_sell": 0.852822,
+    "chao_sell": 0.852822,
+    "time": "2026-12-05 16:01"
    },
    "USD": {
     "hui_buy": 6.652387,
     "chao_buy": 6.599259,
     "hui_sell": 6.68071,
     "chao_sell": 6.68071,
-    "time": "2026-12-05 05:46"
+    "time": "2026-12-05 16:01"
    },
    "EUR": {
-    "hui_buy": 7.194139,
-    "chao_buy": 6.956227,
-    "hui_sell": 7.239366,
-    "chao_sell": 7.239366,
-    "time": "2026-12-05 05:46"
+    "hui_buy": 7.190824,
+    "chao_buy": 6.953022,
+    "hui_sell": 7.242716,
+    "chao_sell": 7.242716,
+    "time": "2026-12-05 16:01"
    },
    "TWD": {
     "hui_buy": 0.201,
     "chao_buy": 0.1944,
     "hui_sell": 0.2027,
     "chao_sell": 0.2027,
-    "time": "2026-12-05 05:46"
+    "time": "2026-12-05 16:01"
    },
    "SGD": {
-    "hui_buy": 5.128654,
-    "chao_buy": 4.959049,
-    "hui_sell": 5.161383,
-    "chao_sell": 5.161383,
-    "time": "2026-12-05 05:46"
+    "hui_buy": 5.127467,
+    "chao_buy": 4.957901,
+    "hui_sell": 5.162579,
+    "chao_sell": 5.162579,
+    "time": "2026-12-05 16:01"
    },
    "JPY": {
-    "hui_buy": 0.04133,
-    "chao_buy": 0.039963,
-    "hui_sell": 0.041596,
-    "chao_sell": 0.041596,
-    "time": "2026-12-05 05:46"
+    "hui_buy": 0.041317,
+    "chao_buy": 0.039951,
+    "hui_sell": 0.041617,
+    "chao_sell": 0.041617,
+    "time": "2026-12-05 16:01"
    },
    "THB": {
     "hui_buy": 0.195403,
     "chao_buy": 0.188941,
     "hui_sell": 0.196862,
     "chao_sell": 0.196862,
-    "time": "2026-12-05 05:46"
+    "time": "2026-12-05 16:01"
    },
    "KRW": {
-    "hui_buy": 0.00495,
-    "chao_buy": 0.004787,
-    "hui_sell": 0.005144,
-    "chao_sell": 0.005144,
-    "time": "2026-12-05 05:46"
+    "hui_buy": 0.004945,
+    "chao_buy": 0.004782,
+    "hui_sell": 0.005141,
+    "chao_sell": 0.005141,
+    "time": "2026-12-05 16:01"
    },
    "GBP": {
-    "hui_buy": 8.631442,
-    "chao_buy": 8.345998,
-    "hui_sell": 8.686342,
-    "chao_sell": 8.686342,
-    "time": "2026-12-05 05:46"
+    "hui_buy": 8.62679,
+    "chao_buy": 8.3415,
+    "hui_sell": 8.690347,
+    "chao_sell": 8.690347,
+    "time": "2026-12-05 16:01"
    },
    "CAD": {
-    "hui_buy": 4.668457,
-    "chao_buy": 4.51407,
-    "hui_sell": 4.698633,
-    "chao_sell": 4.698633,
-    "time": "2026-12-05 05:46"
+    "hui_buy": 4.665206,
+    "chao_buy": 4.510927,
+    "hui_sell": 4.701544,
+    "chao_sell": 4.701544,
+    "time": "2026-12-05 16:01"
    },
    "AUD": {
-    "hui_buy": 4.37529,
-    "chao_buy": 4.230598,
-    "hui_sell": 4.40335,
-    "chao_sell": 4.40335,
-    "time": "2026-12-05 05:46"
+    "hui_buy": 4.371967,
+    "chao_buy": 4.227385,
+    "hui_sell": 4.407362,
+    "chao_sell": 4.407362,
+    "time": "2026-12-05 16:01"
    },
    "CHF": {
-    "hui_buy": 7.789217,
-    "chao_buy": 7.531626,
-    "hui_sell": 7.840071,
-    "chao_sell": 7.840071,
-    "time": "2026-12-05 05:46"
+    "hui_buy": 7.785539,
+    "chao_buy": 7.528069,
+    "hui_sell": 7.850168,
+    "chao_sell": 7.850168,
+    "time": "2026-12-05 16:01"
    },
    "NZD": {
-    "hui_buy": 3.573363,
-    "chao_buy": 3.455191,
-    "hui_sell": 3.598799,
-    "chao_sell": 3.598799,
-    "time": "2026-12-05 05:46"
+    "hui_buy": 3.574029,
+    "chao_buy": 3.455835,
+    "hui_sell": 3.597461,
+    "chao_sell": 3.597461,
+    "time": "2026-12-05 16:01"
    },
    "RUB": {
     "hui_buy": 0.0797,
     "chao_buy": 0.0771,
     "hui_sell": 0.0804,
     "chao_sell": 0.0804,
-    "time": "2026-12-05 05:46"
+    "time": "2026-12-05 16:01"
    },
    "MYR": {
     "hui_buy": 1.5858,
     "chao_buy": 1.5334,
     "hui_sell": 1.5977,
     "chao_sell": 1.5977,
-    "time": "2026-12-05 05:46"
+    "time": "2026-12-05 16:01"
    }
   },
   "nbcb": {
    "HKD": {
-    "hui_buy": 0.84869,
-    "chao_buy": 0.84869,
-    "hui_sell": 0.85273,
-    "chao_sell": 0.85273,
+    "hui_buy": 0.84855,
+    "chao_buy": 0.84855,
+    "hui_sell": 0.85295,
+    "chao_sell": 0.85295,
     "time": "12-05"
    },
    "USD": {
-    "hui_buy": 6.6524,
-    "chao_buy": 6.6524,
-    "hui_sell": 6.6856,
-    "chao_sell": 6.6856,
+    "hui_buy": 6.6526,
+    "chao_buy": 6.6526,
+    "hui_sell": 6.6854,
+    "chao_sell": 6.6854,
     "time": "12-05"
    },
    "EUR": {
-    "hui_buy": 7.1859,
-    "chao_buy": 7.1859,
+    "hui_buy": 7.182,
+    "chao_buy": 7.182,
     "hui_sell": 7.248,
     "chao_sell": 7.248,
     "time": "12-05"
    },
    "SGD": {
-    "hui_buy": 5.1235,
-    "chao_buy": 5.1235,
-    "hui_sell": 5.165,
-    "chao_sell": 5.165,
+    "hui_buy": 5.1161,
+    "chao_buy": 5.1161,
+    "hui_sell": 5.1725,
+    "chao_sell": 5.1725,
     "time": "12-05"
    },
    "JPY": {
-    "hui_buy": 0.041221,
-    "chao_buy": 0.041221,
-    "hui_sell": 0.041708,
-    "chao_sell": 0.041708,
+    "hui_buy": 0.041208,
+    "chao_buy": 0.041208,
+    "hui_sell": 0.041712,
+    "chao_sell": 0.041712,
     "time": "12-05"
    },
    "THB": {
-    "hui_buy": 0.195158,
-    "chao_buy": 0.195158,
-    "hui_sell": 0.196649,
-    "chao_sell": 0.196649,
+    "hui_buy": 0.194025,
+    "chao_buy": 0.194025,
+    "hui_sell": 0.197937,
+    "chao_sell": 0.197937,
     "time": "12-05"
    },
    "GBP": {
-    "hui_buy": 8.6212,
-    "chao_buy": 8.6212,
-    "hui_sell": 8.6935,
-    "chao_sell": 8.6935,
+    "hui_buy": 8.5932,
+    "chao_buy": 8.5932,
+    "hui_sell": 8.7058,
+    "chao_sell": 8.7058,
     "time": "12-05"
    },
    "CAD": {
-    "hui_buy": 4.6628,
-    "chao_buy": 4.6628,
-    "hui_sell": 4.7042,
-    "chao_sell": 4.7042,
+    "hui_buy": 4.6597,
+    "chao_buy": 4.6597,
+    "hui_sell": 4.7043,
+    "chao_sell": 4.7043,
     "time": "12-05"
    },
    "AUD": {
-    "hui_buy": 4.3682,
-    "chao_buy": 4.3682,
-    "hui_sell": 4.4078,
-    "chao_sell": 4.4078,
+    "hui_buy": 4.358,
+    "chao_buy": 4.358,
+    "hui_sell": 4.4147,
+    "chao_sell": 4.4147,
     "time": "12-05"
    },
    "CHF": {
-    "hui_buy": 7.7871,
-    "chao_buy": 7.7871,
-    "hui_sell": 7.8432,
-    "chao_sell": 7.8432,
+    "hui_buy": 7.7831,
+    "chao_buy": 7.7831,
+    "hui_sell": 7.8524,
+    "chao_sell": 7.8524,
     "time": "12-05"
    },
    "NZD": {
-    "hui_buy": 3.5645,
-    "chao_buy": 3.5645,
-    "hui_sell": 3.6035,
-    "chao_sell": 3.6035,
+    "hui_buy": 3.5633,
+    "chao_buy": 3.5633,
+    "hui_sell": 3.6087,
+    "chao_sell": 3.6087,
     "time": "12-05"
    },
    "IDR": {
@@ -2190,68 +2190,68 @@
    }
   },
   "shengjing": {
-   "USD": {
-    "hui_buy": 6.6572,
-    "chao_buy": 6.6027,
-    "hui_sell": 6.6817,
-    "chao_sell": 6.6817,
-    "time": "2026-12-04 16:29:43"
-   },
    "HKD": {
     "hui_buy": 0.84979,
     "chao_buy": 0.84269,
     "hui_sell": 0.85269,
     "chao_sell": 0.85269,
-    "time": "2026-12-04 16:29:58"
+    "time": "2026-12-04 16:29"
    },
-   "JPY": {
-    "hui_buy": 0.041438,
-    "chao_buy": 0.041414,
-    "hui_sell": 0.041441,
-    "chao_sell": 0.041441,
-    "time": "2026-12-04 16:29:58"
+   "USD": {
+    "hui_buy": 6.6572,
+    "chao_buy": 6.6027,
+    "hui_sell": 6.6817,
+    "chao_sell": 6.6817,
+    "time": "2026-12-04 16:29"
    },
    "EUR": {
-    "hui_buy": 7.1789,
-    "chao_buy": 6.9034,
-    "hui_sell": 7.2334,
-    "chao_sell": 7.2334,
-    "time": "2026-12-04 16:29:58"
-   },
-   "GBP": {
-    "hui_buy": 8.5976,
-    "chao_buy": null,
-    "hui_sell": 8.6707,
-    "chao_sell": 8.6707,
-    "time": "2026-12-04 16:29:58"
-   },
-   "CAD": {
-    "hui_buy": 4.65,
-    "chao_buy": null,
-    "hui_sell": 4.692,
-    "chao_sell": 4.692,
-    "time": "2026-12-04 16:29:58"
-   },
-   "AUD": {
-    "hui_buy": 4.3721,
-    "chao_buy": null,
-    "hui_sell": 4.4121,
-    "chao_sell": 4.4121,
-    "time": "2026-12-04 16:29:58"
+    "hui_buy": 7.179,
+    "chao_buy": 6.9035,
+    "hui_sell": 7.2335,
+    "chao_sell": 7.2335,
+    "time": "2026-12-04 16:29"
    },
    "SGD": {
     "hui_buy": 5.1239,
     "chao_buy": null,
     "hui_sell": 5.1701,
     "chao_sell": 5.1701,
-    "time": "2026-12-04 16:29:58"
+    "time": "2026-12-04 16:29"
+   },
+   "JPY": {
+    "hui_buy": 0.041438,
+    "chao_buy": 0.041414,
+    "hui_sell": 0.041441,
+    "chao_sell": 0.041441,
+    "time": "2026-12-04 16:29"
+   },
+   "GBP": {
+    "hui_buy": 8.5977,
+    "chao_buy": null,
+    "hui_sell": 8.6708,
+    "chao_sell": 8.6708,
+    "time": "2026-12-04 16:29"
+   },
+   "CAD": {
+    "hui_buy": 4.65,
+    "chao_buy": null,
+    "hui_sell": 4.692,
+    "chao_sell": 4.692,
+    "time": "2026-12-04 16:29"
+   },
+   "AUD": {
+    "hui_buy": 4.3722,
+    "chao_buy": null,
+    "hui_sell": 4.4122,
+    "chao_sell": 4.4122,
+    "time": "2026-12-04 16:29"
    },
    "CHF": {
     "hui_buy": 7.8045,
     "chao_buy": null,
     "hui_sell": 7.8441,
     "chao_sell": 7.8441,
-    "time": "2026-12-04 16:29:58"
+    "time": "2026-12-04 16:29"
    }
   },
   "cbhb": {
@@ -2263,18 +2263,18 @@
     "time": "2026-12-05 00:01"
    },
    "USD": {
-    "hui_buy": 6.6562,
-    "chao_buy": 6.6029,
-    "hui_sell": 6.6829,
-    "chao_sell": 6.6829,
-    "time": "2026-12-05 00:01"
+    "hui_buy": 6.6573,
+    "chao_buy": 6.6039,
+    "hui_sell": 6.6839,
+    "chao_sell": 6.6839,
+    "time": "2026-12-05 08:41"
    },
    "EUR": {
-    "hui_buy": 7.1756,
-    "chao_buy": 6.9451,
-    "hui_sell": 7.2333,
-    "chao_sell": 7.2333,
-    "time": "2026-12-05 00:01"
+    "hui_buy": 7.1937,
+    "chao_buy": 6.9626,
+    "hui_sell": 7.2515,
+    "chao_sell": 7.2515,
+    "time": "2026-12-05 08:41"
    },
    "SGD": {
     "hui_buy": 5.1213,
@@ -2284,11 +2284,11 @@
     "time": "2026-12-05 00:01"
    },
    "JPY": {
-    "hui_buy": 0.041245,
-    "chao_buy": 0.03992,
-    "hui_sell": 0.041576,
-    "chao_sell": 0.041576,
-    "time": "2026-12-05 00:01"
+    "hui_buy": 0.041342,
+    "chao_buy": 0.040014,
+    "hui_sell": 0.041674,
+    "chao_sell": 0.041674,
+    "time": "2026-12-05 08:41"
    },
    "GBP": {
     "hui_buy": 8.5866,
@@ -2325,151 +2325,151 @@
     "chao_buy": 0.84942,
     "hui_sell": 0.85282,
     "chao_sell": 0.85282,
-    "time": "2026-12-05 06:01"
+    "time": "2026-12-05 16:01"
    },
    "USD": {
-    "hui_buy": 6.65566,
-    "chao_buy": 6.65566,
-    "hui_sell": 6.68467,
-    "chao_sell": 6.68467,
-    "time": "2026-12-05 06:01"
+    "hui_buy": 6.649,
+    "chao_buy": 6.649,
+    "hui_sell": 6.69134,
+    "chao_sell": 6.69134,
+    "time": "2026-12-05 16:01"
    },
    "EUR": {
     "hui_buy": 7.19255,
     "chao_buy": 7.19255,
     "hui_sell": 7.25033,
     "chao_sell": 7.25033,
-    "time": "2026-12-05 06:01"
+    "time": "2026-12-05 16:01"
    },
    "SGD": {
     "hui_buy": 5.12646,
     "chao_buy": 5.12646,
     "hui_sell": 5.16764,
     "chao_sell": 5.16764,
-    "time": "2026-12-05 06:01"
+    "time": "2026-12-05 16:01"
    },
    "JPY": {
     "hui_buy": 0.041333,
     "chao_buy": 0.041333,
     "hui_sell": 0.041665,
     "chao_sell": 0.041665,
-    "time": "2026-12-05 06:01"
+    "time": "2026-12-05 16:01"
    },
    "GBP": {
     "hui_buy": 8.62708,
     "chao_buy": 8.62708,
     "hui_sell": 8.69638,
     "chao_sell": 8.69638,
-    "time": "2026-12-05 06:01"
+    "time": "2026-12-05 16:01"
    },
    "CAD": {
     "hui_buy": 4.66811,
     "chao_buy": 4.66811,
     "hui_sell": 4.70561,
     "chao_sell": 4.70561,
-    "time": "2026-12-05 06:01"
+    "time": "2026-12-05 16:01"
    },
    "AUD": {
     "hui_buy": 4.37066,
     "chao_buy": 4.37066,
     "hui_sell": 4.40576,
     "chao_sell": 4.40576,
-    "time": "2026-12-05 06:01"
+    "time": "2026-12-05 16:01"
    },
    "CHF": {
     "hui_buy": 7.79225,
     "chao_buy": 7.79225,
     "hui_sell": 7.85483,
     "chao_sell": 7.85483,
-    "time": "2026-12-05 06:01"
+    "time": "2026-12-05 16:01"
    },
    "NZD": {
     "hui_buy": 3.57237,
     "chao_buy": 3.57237,
     "hui_sell": 3.60107,
     "chao_sell": 3.60107,
-    "time": "2026-12-05 06:01"
+    "time": "2026-12-05 16:01"
    }
   }
  },
  "banks_hk": {
   "hsbc": {
    "USD": {
-    "tt_buy": 7.8019,
-    "tt_sell": 7.8666,
-    "time": "2026-12-05 05:44",
-    "note_buy": 7.7698,
-    "note_sell": 7.8962
+    "tt_buy": 7.8012,
+    "tt_sell": 7.868,
+    "time": "2026-12-05 05:56",
+    "note_buy": 7.7703,
+    "note_sell": 7.8989
    },
    "EUR": {
-    "tt_buy": 8.4094,
-    "tt_sell": 8.5539,
-    "time": "2026-12-05 05:44",
-    "note_buy": 8.3483,
-    "note_sell": 8.5734
+    "tt_buy": 8.3874,
+    "tt_sell": 8.5783,
+    "time": "2026-12-05 05:56",
+    "note_buy": 8.3471,
+    "note_sell": 8.6193
    },
    "CNY": {
-    "tt_buy": 1.1681,
-    "tt_sell": 1.1823,
-    "time": "2026-12-05 05:44",
-    "note_buy": 1.1595,
-    "note_sell": 1.1884
+    "tt_buy": 1.1667,
+    "tt_sell": 1.1836,
+    "time": "2026-12-05 05:56",
+    "note_buy": 1.1594,
+    "note_sell": 1.191
    },
    "JPY": {
-    "tt_buy": 0.04833,
-    "tt_sell": 0.04913,
-    "time": "2026-12-05 05:44",
-    "note_buy": 0.04793,
-    "note_sell": 0.04934
+    "tt_buy": 0.04819,
+    "tt_sell": 0.0493,
+    "time": "2026-12-05 05:56",
+    "note_buy": 0.04789,
+    "note_sell": 0.04961
    },
    "SGD": {
-    "tt_buy": 5.9985,
-    "tt_sell": 6.1045,
-    "time": "2026-12-05 05:44",
-    "note_buy": 5.951,
-    "note_sell": 6.126
+    "tt_buy": 5.986,
+    "tt_sell": 6.116,
+    "time": "2026-12-05 05:56",
+    "note_buy": 5.9445,
+    "note_sell": 6.1575
    },
    "GBP": {
-    "tt_buy": 10.091,
-    "tt_sell": 10.256,
-    "time": "2026-12-05 05:44",
-    "note_buy": 9.938,
-    "note_sell": 10.312
+    "tt_buy": 10.066,
+    "tt_sell": 10.284,
+    "time": "2026-12-05 05:56",
+    "note_buy": 9.961,
+    "note_sell": 10.39
    },
    "AUD": {
-    "tt_buy": 5.1188,
-    "tt_sell": 5.1962,
-    "time": "2026-12-05 05:44",
-    "note_buy": 5.0705,
-    "note_sell": 5.2037
+    "tt_buy": 5.1002,
+    "tt_sell": 5.2169,
+    "time": "2026-12-05 05:56",
+    "note_buy": 5.0723,
+    "note_sell": 5.2454
    },
    "CAD": {
-    "tt_buy": 5.4616,
-    "tt_sell": 5.5482,
-    "time": "2026-12-05 05:44",
-    "note_buy": 5.4098,
-    "note_sell": 5.5588
+    "tt_buy": 5.4472,
+    "tt_sell": 5.5618,
+    "time": "2026-12-05 05:56",
+    "note_buy": 5.4159,
+    "note_sell": 5.5935
    },
    "NZD": {
-    "tt_buy": 4.1733,
-    "tt_sell": 4.2547,
-    "time": "2026-12-05 05:44",
-    "note_buy": 4.1385,
-    "note_sell": 4.263
+    "tt_buy": 4.1563,
+    "tt_sell": 4.2722,
+    "time": "2026-12-05 05:56",
+    "note_buy": 4.1345,
+    "note_sell": 4.2945
    },
    "THB": {
-    "tt_buy": 0.2266,
-    "tt_sell": 0.2343,
-    "time": "2026-12-05 05:44",
-    "note_buy": 0.2165,
-    "note_sell": 0.2434
+    "tt_buy": 0.2257,
+    "tt_sell": 0.2353,
+    "time": "2026-12-05 05:56",
+    "note_buy": 0.216,
+    "note_sell": 0.2451
    },
    "PHP": {
     "tt_buy": 0.12,
-    "tt_sell": 0.1245,
-    "time": "2026-12-05 05:44",
+    "tt_sell": 0.125,
+    "time": "2026-12-05 05:56",
     "note_buy": 0.119,
-    "note_sell": 0.131
+    "note_sell": 0.1315
    },
    "MYR": {
     "tt_buy": null,
@@ -2477,102 +2477,102 @@
     "time": "2026-12-04 09:09"
    },
    "CHF": {
-    "tt_buy": 9.1224,
-    "tt_sell": 9.2537,
-    "time": "2026-12-05 05:44",
-    "note_buy": 9.0531,
-    "note_sell": 9.2942
+    "tt_buy": 9.0939,
+    "tt_sell": 9.2832,
+    "time": "2026-12-05 05:56",
+    "note_buy": 9.0392,
+    "note_sell": 9.3388
    }
   },
   "hangseng": {
    "USD": {
-    "tt_buy": 7.811,
-    "tt_sell": 7.861,
-    "time": "2026-12-04 23:56",
-    "note_buy": 7.759,
-    "note_sell": 7.883
+    "tt_buy": 7.807,
+    "tt_sell": 7.866,
+    "time": "2026-12-05 15:51",
+    "note_buy": 7.755,
+    "note_sell": 7.888
    },
    "EUR": {
-    "tt_buy": 8.431,
-    "tt_sell": 8.558,
-    "time": "2026-12-04 23:56",
-    "note_buy": 8.367,
-    "note_sell": 8.598
+    "tt_buy": 8.398,
+    "tt_sell": 8.572,
+    "time": "2026-12-05 15:51",
+    "note_buy": 8.334,
+    "note_sell": 8.612
    },
    "CNY": {
-    "tt_buy": 1.1674,
-    "tt_sell": 1.1837,
-    "time": "2026-12-04 23:56",
-    "note_buy": 1.1574,
-    "note_sell": 1.1877
+    "tt_buy": 1.165,
+    "tt_sell": 1.1862,
+    "time": "2026-12-05 15:51",
+    "note_buy": 1.155,
+    "note_sell": 1.1902
    },
    "JPY": {
-    "tt_buy": 0.04842,
-    "tt_sell": 0.04916,
-    "time": "2026-12-04 23:56",
-    "note_buy": 0.04799,
-    "note_sell": 0.04955
+    "tt_buy": 0.04826,
+    "tt_sell": 0.0492,
+    "time": "2026-12-05 15:51",
+    "note_buy": 0.04783,
+    "note_sell": 0.04959
    },
    "SGD": {
-    "tt_buy": 6.031,
-    "tt_sell": 6.074,
-    "time": "2026-12-04 23:56",
-    "note_buy": 5.992,
-    "note_sell": 6.087
+    "tt_buy": 6.008,
+    "tt_sell": 6.08,
+    "time": "2026-12-05 15:51",
+    "note_buy": 5.969,
+    "note_sell": 6.093
    },
    "GBP": {
-    "tt_buy": 10.113,
-    "tt_sell": 10.255,
-    "time": "2026-12-04 23:56",
-    "note_buy": 9.985,
-    "note_sell": 10.383
+    "tt_buy": 10.079,
+    "tt_sell": 10.27,
+    "time": "2026-12-05 15:51",
+    "note_buy": 9.951,
+    "note_sell": 10.398
    },
    "AUD": {
-    "tt_buy": 5.127,
-    "tt_sell": 5.206,
-    "time": "2026-12-04 23:56",
-    "note_buy": 5.07,
-    "note_sell": 5.227
+    "tt_buy": 5.097,
+    "tt_sell": 5.22,
+    "time": "2026-12-05 15:51",
+    "note_buy": 5.04,
+    "note_sell": 5.241
    },
    "CAD": {
-    "tt_buy": 5.47,
-    "tt_sell": 5.556,
-    "time": "2026-12-04 23:56",
-    "note_buy": 5.45,
-    "note_sell": 5.611
+    "tt_buy": 5.449,
+    "tt_sell": 5.559,
+    "time": "2026-12-05 15:51",
+    "note_buy": 5.429,
+    "note_sell": 5.614
    },
    "NZD": {
-    "tt_buy": 4.183,
-    "tt_sell": 4.261,
-    "time": "2026-12-04 23:56",
-    "note_buy": 4.157,
-    "note_sell": 4.304
+    "tt_buy": 4.155,
+    "tt_sell": 4.275,
+    "time": "2026-12-05 15:51",
+    "note_buy": 4.129,
+    "note_sell": 4.318
    },
    "THB": {
-    "tt_buy": 0.2238,
-    "tt_sell": 0.2382,
-    "time": "2026-12-04 23:56",
+    "tt_buy": 0.2235,
+    "tt_sell": 0.2391,
+    "time": "2026-12-05 15:51",
     "note_buy": 0.23,
     "note_sell": 0.25
    },
    "CHF": {
-    "tt_buy": 9.149,
-    "tt_sell": 9.272,
-    "time": "2026-12-04 23:56",
-    "note_buy": 9.085,
-    "note_sell": 9.325
+    "tt_buy": 9.099,
+    "tt_sell": 9.284,
+    "time": "2026-12-05 15:51",
+    "note_buy": 9.035,
+    "note_sell": 9.337
    },
    "ZAR": {
-    "tt_buy": 0.434,
-    "tt_sell": 0.466,
-    "time": "2026-12-04 23:56",
-    "note_buy": 0.377,
-    "note_sell": 0.474
+    "tt_buy": 0.433,
+    "tt_sell": 0.467,
+    "time": "2026-12-05 15:51",
+    "note_buy": 0.376,
+    "note_sell": 0.475
    },
    "TWD": {
     "note_buy": 0.237,
     "note_sell": 0.265,
-    "time": "2026-12-04 23:56"
+    "time": "2026-12-05 15:56"
    }
   },
   "bochk": {
@@ -2581,324 +2581,324 @@
     "tt_sell": 1.18201,
     "note_buy": 1.163,
     "note_sell": 1.192,
-    "time": "2026-12-05 06:02:56"
+    "time": "2026-12-05 16:02:59"
    },
    "USD": {
     "tt_buy": 7.8104,
     "tt_sell": 7.8606,
     "note_buy": 7.8,
     "note_sell": 7.88,
-    "time": "2026-12-05 06:02:56"
+    "time": "2026-12-05 16:02:59"
    },
    "GBP": {
     "tt_buy": 10.08159,
     "tt_sell": 10.27298,
     "note_buy": 10.02,
     "note_sell": 10.27,
-    "time": "2026-12-05 06:02:56"
+    "time": "2026-12-05 16:02:59"
    },
    "JPY": {
     "tt_buy": 0.04831,
     "tt_sell": 0.0492,
     "note_buy": 0.04805,
     "note_sell": 0.04945,
-    "time": "2026-12-05 06:02:56"
+    "time": "2026-12-05 16:02:59"
    },
    "AUD": {
     "tt_buy": 5.10761,
     "tt_sell": 5.21864,
     "note_buy": 5.09,
     "note_sell": 5.23,
-    "time": "2026-12-05 06:02:56"
+    "time": "2026-12-05 16:02:59"
    },
    "NZD": {
     "tt_buy": 4.16259,
     "tt_sell": 4.27053,
     "note_buy": 4.17,
     "note_sell": 4.29,
-    "time": "2026-12-05 06:02:56"
+    "time": "2026-12-05 16:02:59"
    },
    "CAD": {
     "tt_buy": 5.45573,
     "tt_sell": 5.55894,
     "note_buy": 5.43,
     "note_sell": 5.58,
-    "time": "2026-12-05 06:02:56"
+    "time": "2026-12-05 16:02:59"
    },
    "EUR": {
     "tt_buy": 8.40601,
     "tt_sell": 8.56555,
     "note_buy": 8.4,
     "note_sell": 8.55,
-    "time": "2026-12-05 06:02:56"
+    "time": "2026-12-05 16:02:59"
    },
    "CHF": {
     "tt_buy": 9.10888,
     "tt_sell": 9.27847,
     "note_buy": 9.12,
     "note_sell": 9.25,
-    "time": "2026-12-05 06:02:56"
+    "time": "2026-12-05 16:02:59"
    },
    "SGD": {
     "tt_buy": 6.0173,
     "tt_sell": 6.08632,
     "note_buy": 5.97,
     "note_sell": 6.11,
-    "time": "2026-12-05 06:02:56"
+    "time": "2026-12-05 16:02:59"
    },
    "THB": {
     "tt_buy": 0.22685,
     "tt_sell": 0.23554,
     "note_buy": 0.221,
     "note_sell": 0.242,
-    "time": "2026-12-05 06:02:56"
+    "time": "2026-12-05 16:02:59"
    },
    "ZAR": {
     "tt_buy": 0.44063,
     "tt_sell": 0.45907,
     "note_buy": 0.428,
     "note_sell": 0.479,
-    "time": "2026-12-05 06:02:56"
+    "time": "2026-12-05 16:02:59"
    },
    "IDR": {
     "note_buy": 0.00036,
     "note_sell": 0.00051,
-    "time": "2026-12-05 06:02:56"
+    "time": "2026-12-05 16:02:59"
    },
    "MOP": {
     "note_buy": 0.94,
     "note_sell": 1.0,
-    "time": "2026-12-05 06:02:56"
+    "time": "2026-12-05 16:02:59"
    },
    "TWD": {
     "note_buy": 0.225,
     "note_sell": 0.253,
-    "time": "2026-12-05 06:02:56"
+    "time": "2026-12-05 16:02:59"
    }
   },
   "icbcasia": {
    "USD": {
-    "tt_buy": 7.8101,
-    "tt_sell": 7.8601,
-    "time": "2026-12-05 05:50"
+    "tt_buy": 7.81005,
+    "tt_sell": 7.86005,
+    "time": "2026-12-05 15:50"
    },
    "EUR": {
-    "tt_buy": 8.41418,
-    "tt_sell": 8.55418,
-    "time": "2026-12-05 05:50"
+    "tt_buy": 8.41301,
+    "tt_sell": 8.55301,
+    "time": "2026-12-05 15:50"
    },
    "CNY": {
     "tt_buy": 1.16659,
     "tt_sell": 1.18399,
-    "time": "2026-12-05 05:50"
+    "time": "2026-12-05 15:50"
    },
    "JPY": {
-    "tt_buy": 0.048391,
-    "tt_sell": 0.049111,
-    "time": "2026-12-05 05:50"
+    "tt_buy": 0.048388,
+    "tt_sell": 0.049108,
+    "time": "2026-12-05 15:50"
    },
    "SGD": {
-    "tt_buy": 5.9972,
-    "tt_sell": 6.0972,
-    "time": "2026-12-05 05:50"
+    "tt_buy": 5.9986,
+    "tt_sell": 6.0986,
+    "time": "2026-12-05 15:50"
    },
    "GBP": {
     "tt_buy": 10.11077,
     "tt_sell": 10.24077,
-    "time": "2026-12-05 05:50"
+    "time": "2026-12-05 15:50"
    },
    "AUD": {
-    "tt_buy": 5.12203,
-    "tt_sell": 5.19203,
-    "time": "2026-12-05 05:50"
+    "tt_buy": 5.12399,
+    "tt_sell": 5.19399,
+    "time": "2026-12-05 15:50"
    },
    "CAD": {
-    "tt_buy": 5.47004,
-    "tt_sell": 5.54004,
-    "time": "2026-12-05 05:50"
+    "tt_buy": 5.46927,
+    "tt_sell": 5.53927,
+    "time": "2026-12-05 15:50"
    },
    "NZD": {
-    "tt_buy": 4.17847,
-    "tt_sell": 4.25047,
-    "time": "2026-12-05 05:50"
+    "tt_buy": 4.17887,
+    "tt_sell": 4.25087,
+    "time": "2026-12-05 15:50"
    },
    "CHF": {
-    "tt_buy": 9.16164,
-    "tt_sell": 9.21864,
-    "time": "2026-12-05 05:50"
+    "tt_buy": 9.16271,
+    "tt_sell": 9.21971,
+    "time": "2026-12-05 15:50"
    }
   },
   "cncbi": {
    "USD": {
     "tt_buy": 7.8176,
     "tt_sell": 7.8538,
-    "time": "2026-12-05 06:00"
+    "time": "2026-12-05 16:01"
    },
    "EUR": {
     "tt_buy": 8.4242,
     "tt_sell": 8.5418,
-    "time": "2026-12-05 06:00"
+    "time": "2026-12-05 16:01"
    },
    "CNY": {
     "tt_buy": 1.1663,
     "tt_sell": 1.1839,
-    "time": "2026-12-05 06:00"
+    "time": "2026-12-05 16:01"
    },
    "JPY": {
     "tt_buy": 0.04842,
     "tt_sell": 0.04907,
-    "time": "2026-12-05 06:00"
+    "time": "2026-12-05 16:01"
    },
    "SGD": {
     "tt_buy": 6.0133,
     "tt_sell": 6.0819,
-    "time": "2026-12-05 06:00"
+    "time": "2026-12-05 16:01"
    },
    "GBP": {
     "tt_buy": 10.1179,
     "tt_sell": 10.2363,
-    "time": "2026-12-05 06:00"
+    "time": "2026-12-05 16:01"
    },
    "AUD": {
     "tt_buy": 5.1221,
     "tt_sell": 5.1976,
-    "time": "2026-12-05 06:00"
+    "time": "2026-12-05 16:01"
    },
    "CAD": {
     "tt_buy": 5.4714,
     "tt_sell": 5.5386,
-    "time": "2026-12-05 06:00"
+    "time": "2026-12-05 16:01"
    },
    "NZD": {
     "tt_buy": 4.1738,
     "tt_sell": 4.256,
-    "time": "2026-12-05 06:00"
+    "time": "2026-12-05 16:01"
    },
    "CHF": {
     "tt_buy": 9.1279,
     "tt_sell": 9.249,
-    "time": "2026-12-05 06:00"
+    "time": "2026-12-05 16:01"
    },
    "NOK": {
     "tt_buy": 0.7804,
     "tt_sell": 0.7997,
-    "time": "2026-12-05 06:00"
+    "time": "2026-12-05 16:01"
    }
   },
   "cmbwlb": {
    "AUD": {
-    "time": "2026-12-05 06:04:38",
+    "time": "2026-12-05 16:07:39",
     "tt_buy": 5.14,
     "tt_sell": 5.176,
     "note_buy": 5.123,
     "note_sell": 5.213
    },
    "CNY": {
-    "time": "2026-12-05 06:04:38",
+    "time": "2026-12-05 16:07:39",
     "tt_buy": 1.168,
     "tt_sell": 1.183,
     "note_buy": 1.165,
     "note_sell": 1.183
    },
    "CAD": {
-    "time": "2026-12-05 06:04:38",
+    "time": "2026-12-05 16:07:39",
     "tt_buy": 5.486,
     "tt_sell": 5.522,
     "note_buy": 5.469,
     "note_sell": 5.559
    },
    "DKK": {
-    "time": "2026-12-05 06:04:38",
+    "time": "2026-12-05 16:07:39",
     "tt_buy": 1.128,
     "tt_sell": 1.148,
     "note_buy": 1.085,
     "note_sell": 1.165
    },
    "EUR": {
-    "time": "2026-12-05 06:04:38",
+    "time": "2026-12-05 16:07:39",
     "tt_buy": 8.452,
     "tt_sell": 8.516,
     "note_buy": 8.44,
     "note_sell": 8.53
    },
    "JPY": {
-    "time": "2026-12-05 06:04:38",
+    "time": "2026-12-05 16:07:39",
     "tt_buy": 0.04852,
     "tt_sell": 0.04898,
     "note_buy": 0.0484,
     "note_sell": 0.0494
    },
    "NZD": {
-    "time": "2026-12-05 06:04:38",
+    "time": "2026-12-05 16:07:39",
     "tt_buy": 4.195,
     "tt_sell": 4.235,
     "note_buy": 4.17,
     "note_sell": 4.28
    },
    "GBP": {
-    "time": "2026-12-05 06:04:38",
+    "time": "2026-12-05 16:07:39",
     "tt_buy": 10.139,
     "tt_sell": 10.213,
     "note_buy": 10.11,
     "note_sell": 10.28
    },
    "SGD": {
-    "time": "2026-12-05 06:04:38",
+    "time": "2026-12-05 16:07:39",
     "tt_buy": 6.028,
     "tt_sell": 6.072,
     "note_buy": 6.01,
     "note_sell": 6.08
    },
    "SEK": {
-    "time": "2026-12-05 06:04:38",
+    "time": "2026-12-05 16:07:39",
     "tt_buy": 0.7489,
     "tt_sell": 0.7689,
     "note_buy": 0.706,
     "note_sell": 0.786
    },
    "CHF": {
-    "time": "2026-12-05 06:04:38",
+    "time": "2026-12-05 16:07:39",
     "tt_buy": 9.158,
     "tt_sell": 9.222,
     "note_buy": 9.14,
     "note_sell": 9.235
    },
    "THB": {
-    "time": "2026-12-05 06:04:38",
+    "time": "2026-12-05 16:07:39",
     "tt_buy": 0.2286,
     "tt_sell": 0.2366,
     "note_buy": 0.221,
     "note_sell": 0.246
    },
    "USD": {
-    "time": "2026-12-05 06:04:38",
+    "time": "2026-12-05 16:07:39",
     "tt_buy": 7.817,
     "tt_sell": 7.853,
     "note_buy": 7.81,
     "note_sell": 7.87
    },
    "IDR": {
-    "time": "2026-12-05 06:04:38",
+    "time": "2026-12-05 16:07:39",
     "note_buy": 0.000256,
     "note_sell": 0.000556
    },
    "NOK": {
-    "time": "2026-12-05 06:04:38",
+    "time": "2026-12-05 16:07:39",
     "note_buy": 0.74,
     "note_sell": 0.82
    },
    "PHP": {
-    "time": "2026-12-05 06:04:38",
+    "time": "2026-12-05 16:07:39",
     "note_buy": 0.109,
     "note_sell": 0.132
    },
    "ZAR": {
-    "time": "2026-12-05 06:04:38",
+    "time": "2026-12-05 16:07:39",
     "note_buy": 0.35,
     "note_sell": 0.51
    },
    "TWD": {
-    "time": "2026-12-05 06:04:38",
+    "time": "2026-12-05 16:07:39",
     "note_buy": 0.224,
     "note_sell": 0.254
    }
