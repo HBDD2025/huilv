@@ -1,6 +1,6 @@
 # 官方来源巡检
 
-2026-12-21T02:15:15+00:00
+2026-12-22T03:57:11+00:00
 
 - Amex · Brilliant 官方权益: failed
 - Amex · 每月餐饮报销条款: failed
@@ -13,8 +13,8 @@
 - Chase · World of Hyatt 完整条款: failed
 - Chase · Ritz 积分及报销条款: unchanged
 - Chase · Ritz 休息室及保障条款: unchanged
-- Capital One · Savor 官方权益: unchanged
-- Capital One · Venture X 当前产品页: unchanged
+- Capital One · Savor 官方权益: changed
+- Capital One · Venture X 当前产品页: changed
 - Capital One · Venture X 权益指南: unchanged
 - Capital One · 休息室当前准入规则: unchanged
 - Citi · Strata Premier 完整权益: unchanged
